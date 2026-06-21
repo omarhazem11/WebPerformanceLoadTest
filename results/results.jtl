@@ -1,0 +1,1101 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1782038145629,1100,Login Request,200,OK,Thread Group 1-1,text,true,,622,321,3,3,https://demoqa.com/Account/v1/Login,1100,0,446
+1782038146301,521,Login Request,200,OK,Thread Group 1-2,text,true,,622,321,3,3,https://demoqa.com/Account/v1/Login,521,0,164
+1782038147491,871,Login Request,200,OK,Thread Group 1-3,text,true,,622,321,4,4,https://demoqa.com/Account/v1/Login,871,0,183
+1782038148864,402,Login Request,200,OK,Thread Group 1-4,text,true,,622,321,5,5,https://demoqa.com/Account/v1/Login,402,0,169
+1782038148066,1291,Generate Token Request,200,OK,Thread Group 1-2,text,true,,526,329,5,5,https://demoqa.com/Account/v1/GenerateToken,1291,0,0
+1782038148416,1718,Generate Token Request,200,OK,Thread Group 1-1,text,true,,526,329,6,6,https://demoqa.com/Account/v1/GenerateToken,1718,0,0
+1782038149741,914,Login Request,200,OK,Thread Group 1-5,text,true,,622,321,6,6,https://demoqa.com/Account/v1/Login,914,0,223
+1782038150654,129,Get All Books Request,200,OK,Thread Group 1-2,text,true,,4762,224,7,7,https://demoqa.com/BookStore/v1/Books,128,0,0
+1782038149172,2031,Generate Token Request,200,OK,Thread Group 1-3,text,true,,526,329,7,7,https://demoqa.com/Account/v1/GenerateToken,2031,0,0
+1782038151707,170,Get All Books Request,200,OK,Thread Group 1-1,text,true,,4762,224,8,8,https://demoqa.com/BookStore/v1/Books,169,0,0
+1782038151363,573,Login Request,200,OK,Thread Group 1-7,text,true,,622,321,8,8,https://demoqa.com/Account/v1/Login,572,0,309
+1782038151339,610,Login Request,200,OK,Thread Group 1-6,text,true,,622,321,8,8,https://demoqa.com/Account/v1/Login,610,0,154
+1782038149798,2901,Generate Token Request,200,OK,Thread Group 1-4,text,true,,526,329,9,9,https://demoqa.com/Account/v1/GenerateToken,2901,0,0
+1782038151972,973,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-2,text,true,,333,515,9,9,https://demoqa.com/BookStore/v1/Book,973,0,0
+1782038153121,126,Get All Books Request,200,OK,Thread Group 1-3,text,true,,4762,224,9,9,https://demoqa.com/BookStore/v1/Books,125,0,0
+1782038152689,947,Login Request,200,OK,Thread Group 1-8,text,true,,622,321,9,9,https://demoqa.com/Account/v1/Login,947,0,289
+1782038153138,954,Login Request,200,OK,Thread Group 1-9,text,true,,622,321,10,10,https://demoqa.com/Account/v1/Login,954,0,193
+1782038153415,677,Get All Books Request,200,OK,Thread Group 1-4,text,true,,4762,224,10,10,https://demoqa.com/BookStore/v1/Books,677,0,0
+1782038151805,2396,Generate Token Request,200,OK,Thread Group 1-5,text,true,,526,329,10,10,https://demoqa.com/Account/v1/GenerateToken,2396,0,0
+1782038153935,1524,Login Request,200,OK,Thread Group 1-10,text,true,,624,322,11,11,https://demoqa.com/Account/v1/Login,1524,0,169
+1782038153526,2686,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-2,text,true,,333,515,12,12,https://demoqa.com/BookStore/v1/Book,2686,0,0
+1782038155098,1377,Get All Books Request,200,OK,Thread Group 1-5,text,true,,4762,224,12,12,https://demoqa.com/BookStore/v1/Books,1377,0,0
+1782038153937,2778,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-3,text,true,,333,515,13,13,https://demoqa.com/BookStore/v1/Book,2778,0,0
+1782038152276,4547,Generate Token Request,200,OK,Thread Group 1-7,text,true,,526,329,13,13,https://demoqa.com/Account/v1/GenerateToken,4547,0,0
+1782038155126,1727,Login Request,200,OK,Thread Group 1-11,text,true,,624,322,13,13,https://demoqa.com/Account/v1/Login,1727,0,169
+1782038153363,4163,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-1,text,true,,333,515,13,13,https://demoqa.com/BookStore/v1/Book,4163,0,0
+1782038155104,2839,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-4,text,true,,333,515,14,14,https://demoqa.com/BookStore/v1/Book,2839,0,0
+1782038152469,6043,Generate Token Request,200,OK,Thread Group 1-6,text,true,,526,329,14,14,https://demoqa.com/Account/v1/GenerateToken,6042,0,0
+1782038156816,2235,Login Request,200,OK,Thread Group 1-12,text,true,,624,322,15,15,https://demoqa.com/Account/v1/Login,2235,0,159
+1782038153882,6888,Generate Token Request,200,OK,Thread Group 1-8,text,true,,526,329,17,17,https://demoqa.com/Account/v1/GenerateToken,6888,0,0
+1782038157371,3528,Login Request,200,OK,Thread Group 1-13,text,true,,624,322,17,17,https://demoqa.com/Account/v1/Login,3528,0,172
+1782038158022,3560,Login Request,200,OK,Thread Group 1-14,text,true,,624,322,17,17,https://demoqa.com/Account/v1/Login,3560,0,165
+1782038158511,3103,Get All Books Request,200,OK,Thread Group 1-7,text,true,,4762,224,17,17,https://demoqa.com/BookStore/v1/Books,3103,0,0
+1782038159095,2522,Get All Books Request,200,OK,Thread Group 1-6,text,true,,4762,224,17,17,https://demoqa.com/BookStore/v1/Books,2522,0,0
+1782038155362,6890,Generate Token Request,200,OK,Thread Group 1-9,text,true,,526,329,18,18,https://demoqa.com/Account/v1/GenerateToken,6890,0,0
+1782038156902,5576,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-3,text,true,,333,515,18,18,https://demoqa.com/BookStore/v1/Book,5576,0,0
+1782038160439,2558,Login Request,200,OK,Thread Group 1-16,text,true,,624,322,19,19,https://demoqa.com/Account/v1/Login,2558,0,150
+1782038161296,1701,Get All Books Request,200,OK,Thread Group 1-8,text,true,,4762,224,19,19,https://demoqa.com/BookStore/v1/Books,1701,0,0
+1782038159494,3974,Login Request,200,OK,Thread Group 1-15,text,true,,624,322,19,19,https://demoqa.com/Account/v1/Login,3974,0,321
+1782038158193,5565,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-5,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,5565,0,0
+1782038161404,2408,Login Request,200,OK,Thread Group 1-17,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2408,0,155
+1782038156730,7156,Generate Token Request,200,OK,Thread Group 1-10,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7156,0,0
+1782038158346,5845,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-1,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,5845,0,0
+1782038159141,5699,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-4,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,5699,0,0
+1782038157862,7813,Generate Token Request,200,OK,Thread Group 1-11,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7813,0,0
+1782038157272,8410,Add First Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,8410,0,0
+1782038162888,3653,Login Request,200,OK,Thread Group 1-18,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3653,0,287
+1782038163352,3254,Get All Books Request,200,OK,Thread Group 1-9,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3254,0,0
+1782038163067,3974,Login Request,200,OK,Thread Group 1-19,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3974,0,156
+1782038159105,8194,Generate Token Request,200,OK,Thread Group 1-12,text,false,"The operation lasted too long: It took 8,194 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8194,0,0
+1782038162125,7003,Generate Token Request,200,OK,Thread Group 1-14,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7003,0,0
+1782038164734,5208,Get All Books Request,200,OK,Thread Group 1-10,text,false,"The operation lasted too long: It took 5,208 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,5208,0,0
+1782038163957,6002,Login Request,200,OK,Thread Group 1-20,text,false,"The operation lasted too long: It took 6,002 milliseconds, but should not have lasted longer than 5,000 milliseconds.",624,322,20,20,https://demoqa.com/Account/v1/Login,6002,0,162
+1782038162534,7980,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-6,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,7979,0,0
+1782038162782,8219,Generate Token Request,200,OK,Thread Group 1-13,text,false,"The operation lasted too long: It took 8,219 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8219,0,0
+1782038162405,9212,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-7,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,9212,0,0
+1782038166946,5414,Get All Books Request,200,OK,Thread Group 1-11,text,false,"The operation lasted too long: It took 5,414 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,5414,0,0
+1782038163368,9422,Generate Token Request,200,OK,Thread Group 1-16,text,false,"The operation lasted too long: It took 9,422 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9422,0,0
+1782038163682,9764,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-8,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,9764,0,0
+1782038169462,4093,Get All Books Request,200,OK,Thread Group 1-12,text,false,"The operation lasted too long: It took 4,093 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,4093,0,0
+1782038164659,9422,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-5,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,9422,0,0
+1782038170485,3595,Get All Books Request,200,OK,Thread Group 1-14,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3595,0,0
+1782038163989,10448,Generate Token Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 10,448 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,10448,0,0
+1782038171534,2902,Get All Books Request,200,OK,Thread Group 1-13,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2902,0,0
+1782038167099,7757,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-9,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,7757,0,0
+1782038163592,11865,Add First Book To Collection Request,201,Created,Thread Group 1-3,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,11865,0,0
+1782038164408,11116,Add First Book To Collection Request,201,Created,Thread Group 1-1,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,11116,0,0
+1782038165041,10483,Generate Token Request,200,OK,Thread Group 1-17,text,false,"The operation lasted too long: It took 10,483 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,10483,0,0
+1782038170906,5557,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5556,0,0
+1782038174211,2259,Get All Books Request,200,OK,Thread Group 1-16,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2259,0,0
+1782038165469,11349,Add First Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,11349,0,0
+1782038171770,5468,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-7,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,5468,0,0
+1782038174776,2472,Get All Books Request,200,OK,Thread Group 1-15,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2472,0,0
+1782038166553,11068,Add Second Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,11067,0,0
+1782038175990,2232,Get All Books Request,200,OK,Thread Group 1-17,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2231,0,0
+1782038174063,4251,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-8,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,4251,0,0
+1782038167245,11447,Generate Token Request,200,OK,Thread Group 1-18,text,false,"The operation lasted too long: It took 11,447 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,11447,0,0
+1782038172673,6306,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-6,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,6305,0,0
+1782038174338,5089,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5088,0,0
+1782038174382,5555,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5555,0,0
+1782038174823,5879,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5879,0,0
+1782038169147,12148,Generate Token Request,200,OK,Thread Group 1-19,text,false,"The operation lasted too long: It took 12,148 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,12148,0,0
+1782038175504,5819,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5819,0,0
+1782038174848,6483,Add First Book To Collection Request,201,Created,Thread Group 1-5,text,false,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,6483,0,0
+1782038178860,2633,Get User Collection Request,200,OK,Thread Group 1-2,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/522f2b82-ccb4-4e23-ab1e-8cdd29c8b2b2,2633,0,0
+1782038175973,5552,Add Second Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,5552,0,0
+1782038175784,5855,Add Second Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,5855,0,0
+1782038180099,1656,Get All Books Request,200,OK,Thread Group 1-18,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1656,0,0
+1782038176426,5865,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-9,text,true,,333,515,20,20,https://demoqa.com/BookStore/v1/Book,5865,0,0
+1782038178364,4000,Add First Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,4000,0,0
+1782038177609,4755,Add Second Book To Collection Request,201,Created,Thread Group 1-4,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,4755,0,0
+1782038177201,5467,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5467,0,0
+1782038178367,4902,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4902,0,0
+1782038178435,4856,Add First Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,4856,0,0
+1782038182078,1214,Get All Books Request,200,OK,Thread Group 1-19,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1214,0,0
+1782038178578,5181,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5181,0,0
+1782038179610,4153,Add First Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,4153,0,0
+1782038171083,12936,Generate Token Request,200,OK,Thread Group 1-20,text,false,"The operation lasted too long: It took 12,936 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,12936,0,0
+1782038179962,4420,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4420,0,0
+1782038182858,1663,Get User Collection Request,200,OK,Thread Group 1-3,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/b2e4634d-2c60-45d5-905a-c38930b11d0b,1663,0,0
+1782038182867,1667,Get User Collection Request,200,OK,Thread Group 1-1,text,true,,2051,418,20,20,https://demoqa.com/Account/v1/User/73db0386-952a-4d24-a35f-05406576e425,1667,0,0
+1782038182950,1824,Get User Collection Request,200,OK,Thread Group 1-4,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/21243031-4b61-4d05-b45b-cd448e051252,1824,0,0
+1782038180258,4682,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4682,0,0
+1782038184051,1157,Get All Books Request,200,OK,Thread Group 1-20,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1157,0,0
+1782038180585,4873,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4873,0,0
+1782038182270,3625,Add Second Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,3625,0,0
+1782038181924,4028,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4028,0,0
+1782038182701,3376,Add First Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3376,0,0
+1782038183268,3159,Add First Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,3159,0,0
+1782038182097,4442,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4442,0,0
+1782038182647,4104,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038183494,3497,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3497,0,0
+1782038184220,2983,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,2983,0,0
+1782038183647,3560,Add Second Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,3560,0,0
+1782038184040,3169,Add Second Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,3169,0,0
+1782038184570,3025,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3025,0,0
+1782038186520,1264,Get User Collection Request,200,OK,Thread Group 1-5,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/93708b3e-91b2-4b03-8c6a-e7c9ecc73949,1264,0,0
+1782038184717,3303,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3303,0,0
+1782038184865,3524,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038185016,3376,Add Second Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,3376,0,0
+1782038185289,3301,Add First Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3301,0,0
+1782038185706,2894,Add First Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2894,0,0
+1782038187982,802,Get User Collection Request,200,OK,Thread Group 1-8,text,true,,2069,418,20,20,https://demoqa.com/Account/v1/User/becb00a1-ff08-4c63-a0c3-14693c6f6919,802,0,0
+1782038184913,3939,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038186546,2819,Add First Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2819,0,0
+1782038185155,4597,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038188677,1362,Get User Collection Request,200,OK,Thread Group 1-7,text,true,,2026,418,20,20,https://demoqa.com/Account/v1/User/188d5fd0-a931-4432-b6c1-26734f4433f0,1362,0,0
+1782038186550,3490,Add Second Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3489,0,0
+1782038187384,2655,Add First Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2655,0,0
+1782038189105,1046,Get User Collection Request,200,OK,Thread Group 1-6,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/54f26728-e47f-441d-8443-608c59d57d22,1046,0,0
+1782038186090,4198,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4198,0,0
+1782038186109,4751,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4751,0,0
+1782038188028,2856,Add Second Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,501,20,20,https://demoqa.com/BookStore/v1/Books,2856,0,0
+1782038188266,2797,Add First Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2797,0,0
+1782038187506,3823,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038188031,3670,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3670,0,0
+1782038188662,3299,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038191011,1317,Get User Collection Request,200,OK,Thread Group 1-10,text,true,,2026,419,20,20,https://demoqa.com/Account/v1/User/9617b40a-bc00-4f1f-ab52-93b245c2f767,1317,0,0
+1782038188701,3697,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3697,0,0
+1782038191426,1242,Get User Collection Request,200,OK,Thread Group 1-9,text,true,,1465,418,20,20,https://demoqa.com/Account/v1/User/97862065-30c3-4b39-83b4-4adcafbec14d,1242,0,0
+1782038189313,3433,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038189510,3246,Add Second Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3246,0,0
+1782038189328,3429,Add Second Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3428,0,0
+1782038189516,3241,Add First Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3240,0,0
+1782038189439,3763,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038190108,3306,Add Second Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3306,0,0
+1782038190056,3611,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038192030,1958,Verify Book Deleted,200,OK,Thread Group 1-2,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/522f2b82-ccb4-4e23-ab1e-8cdd29c8b2b2,1958,0,0
+1782038191691,2574,Add Second Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2574,0,0
+1782038191267,3041,Add First Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3041,0,0
+1782038190133,4198,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038190345,4096,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038193750,1024,Verify Book Deleted,200,OK,Thread Group 1-4,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/21243031-4b61-4d05-b45b-cd448e051252,1024,0,0
+1782038193800,1208,Get User Collection Request,200,OK,Thread Group 1-13,text,true,,2013,419,20,20,https://demoqa.com/Account/v1/User/b14a9677-66fb-40ae-b875-0ad48a8419c4,1208,0,0
+1782038190999,4080,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038193850,1272,Get User Collection Request,200,OK,Thread Group 1-12,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/47851850-d7c8-42af-8fd0-088083e5ac37,1272,0,0
+1782038193857,1351,Verify Book Deleted,200,OK,Thread Group 1-3,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/b2e4634d-2c60-45d5-905a-c38930b11d0b,1351,0,0
+1782038194330,1066,Get User Collection Request,200,OK,Thread Group 1-11,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/26e0bedf-3aeb-4cf5-b453-0c9fa6250b51,1066,0,0
+1782038191840,3568,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3568,0,0
+1782038191970,3497,Add Second Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3497,0,0
+1782038193000,2614,Add First Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2614,0,0
+1782038193490,2425,Add First Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2425,0,0
+1782038195127,813,Get User Collection Request,200,OK,Thread Group 1-16,text,true,,2563,419,20,20,https://demoqa.com/Account/v1/User/9206ed88-df33-49a1-b67c-b4a2af5dc819,813,0,0
+1782038193759,2211,Add Second Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2211,0,0
+1782038194684,1416,Login Request,200,OK,Thread Group 1-2,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1416,0,0
+1782038192965,3641,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038192525,4445,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038196134,902,Get User Collection Request,200,OK,Thread Group 1-14,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/a83589d6-ad70-4da5-8704-61c61552dec2,902,0,0
+1782038195871,1249,Verify Book Deleted,200,OK,Thread Group 1-1,text,true,,916,418,20,20,https://demoqa.com/Account/v1/User/73db0386-952a-4d24-a35f-05406576e425,1249,0,0
+1782038193120,4230,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038195384,1966,Add Second Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,1966,0,0
+1782038194934,2986,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038195239,3661,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038196123,3059,Login Request,200,OK,Thread Group 1-4,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3059,0,0
+1782038196951,2281,Get User Collection Request,200,OK,Thread Group 1-15,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/f4971859-fa8d-433a-9ff6-2113e2da4586,2281,0,0
+1782038195832,4083,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038197258,3284,Login Request,200,OK,Thread Group 1-3,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3284,0,0
+1782038196352,4365,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038196441,5097,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038197983,3638,Login Request,200,OK,Thread Group 1-1,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3638,0,0
+1782038198398,3678,Verify Book Deleted,200,OK,Thread Group 1-5,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/93708b3e-91b2-4b03-8c6a-e7c9ecc73949,3677,0,0
+1782038198273,3816,Get User Collection Request,200,OK,Thread Group 1-17,text,true,,2617,419,20,20,https://demoqa.com/Account/v1/User/3d188fd9-f079-4e74-b9a6-96f73885b837,3816,0,0
+1782038196223,5880,Add Second Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5880,0,0
+1782038196795,5321,Generate Token Request,200,OK,Thread Group 1-2,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5321,0,0
+1782038199051,3186,Verify Book Deleted,200,OK,Thread Group 1-8,text,true,,934,418,20,20,https://demoqa.com/Account/v1/User/becb00a1-ff08-4c63-a0c3-14693c6f6919,3186,0,0
+1782038196488,5861,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038200531,2237,Verify Book Deleted,200,OK,Thread Group 1-6,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/54f26728-e47f-441d-8443-608c59d57d22,2237,0,0
+1782038196568,6371,Delete Book Request,204,No Content,Thread Group 1-12,,false,"The operation lasted too long: It took 6,371 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038196899,6546,Add First Book To Collection Request,201,Created,Thread Group 1-20,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6546,0,0
+1782038197450,6007,Add Second Book To Collection Request,201,Created,Thread Group 1-19,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6006,0,0
+1782038197170,6379,Delete Book Request,204,No Content,Thread Group 1-9,,false,"The operation lasted too long: It took 6,379 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,515,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038201738,1879,Verify Book Deleted,200,OK,Thread Group 1-7,text,true,,891,418,20,20,https://demoqa.com/Account/v1/User/188d5fd0-a931-4432-b6c1-26734f4433f0,1879,0,0
+1782038197816,6349,Delete Book Request,204,No Content,Thread Group 1-10,,false,"The operation lasted too long: It took 6,349 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038199917,4761,Generate Token Request,200,OK,Thread Group 1-4,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4761,0,0
+1782038198110,6896,Delete Book Request,204,No Content,Thread Group 1-14,,false,"The operation lasted too long: It took 6,896 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038202637,2876,Login Request,200,OK,Thread Group 1-5,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2876,0,0
+1782038199964,5724,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038203561,2307,Get All Books Request,200,OK,Thread Group 1-2,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2307,0,0
+1782038203676,2596,Login Request,200,OK,Thread Group 1-7,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2596,0,0
+1782038203367,3055,Login Request,200,OK,Thread Group 1-8,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3055,0,0
+1782038204157,2321,Verify Book Deleted,200,OK,Thread Group 1-9,text,true,,329,418,20,20,https://demoqa.com/Account/v1/User/97862065-30c3-4b39-83b4-4adcafbec14d,2321,0,0
+1782038201497,5111,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038204285,2542,Get User Collection Request,200,OK,Thread Group 1-18,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8f02e348-35d7-4740-bcff-dda510d36ed4,2542,0,0
+1782038204435,2705,Verify Book Deleted,200,OK,Thread Group 1-10,text,true,,891,419,20,20,https://demoqa.com/Account/v1/User/9617b40a-bc00-4f1f-ab52-93b245c2f767,2705,0,0
+1782038204578,2587,Get User Collection Request,200,OK,Thread Group 1-19,text,true,,2051,419,20,20,https://demoqa.com/Account/v1/User/d1b63513-be8f-4077-b9a8-0eaabb50382e,2587,0,0
+1782038204324,3171,Login Request,200,OK,Thread Group 1-6,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3171,0,0
+1782038205012,2607,Get All Books Request,200,OK,Thread Group 1-4,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2607,0,0
+1782038202936,4823,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038202106,5753,Generate Token Request,200,OK,Thread Group 1-3,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5753,0,0
+1782038207309,1208,Login Request,200,OK,Thread Group 1-9,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1208,0,0
+1782038202947,5602,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038207359,1424,Verify Book Deleted,200,OK,Thread Group 1-13,text,true,,878,419,20,20,https://demoqa.com/Account/v1/User/b14a9677-66fb-40ae-b875-0ad48a8419c4,1424,0,0
+1782038203086,5913,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038204826,4725,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038204183,5402,Add Second Book To Collection Request,201,Created,Thread Group 1-20,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5402,0,0
+1782038202966,6619,Generate Token Request,200,OK,Thread Group 1-1,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6619,0,0
+1782038205931,4178,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038208051,2550,Login Request,200,OK,Thread Group 1-10,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2550,0,0
+1782038206465,4320,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038206742,4727,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4727,0,187
+1782038206998,4641,Generate Token Request,200,OK,Thread Group 1-5,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4641,0,0
+1782038208743,2900,Get All Books Request,200,OK,Thread Group 1-3,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2900,0,143
+1782038209263,2836,Verify Book Deleted,200,OK,Thread Group 1-11,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/26e0bedf-3aeb-4cf5-b453-0c9fa6250b51,2836,0,0
+1782038210018,2934,Verify Book Deleted,200,OK,Thread Group 1-16,text,true,,1429,419,20,20,https://demoqa.com/Account/v1/User/9206ed88-df33-49a1-b67c-b4a2af5dc819,2934,0,0
+1782038210164,2967,Verify Book Deleted,200,OK,Thread Group 1-12,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/47851850-d7c8-42af-8fd0-088083e5ac37,2967,0,0
+1782038207064,6246,Generate Token Request,200,OK,Thread Group 1-7,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6245,0,0
+1782038210622,2697,Get User Collection Request,200,OK,Thread Group 1-20,text,true,,2546,419,20,20,https://demoqa.com/Account/v1/User/60ceeda8-d033-4663-a190-f14534294a8e,2697,0,0
+1782038208391,5571,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038210724,3573,Login Request,200,OK,Thread Group 1-13,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3573,0,0
+1782038211510,2786,Verify Book Deleted,200,OK,Thread Group 1-15,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/f4971859-fa8d-433a-9ff6-2113e2da4586,2786,0,0
+1782038208570,6113,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6113,0,0
+1782038211629,3057,Get All Books Request,200,OK,Thread Group 1-1,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3057,0,435
+1782038212246,2674,Get All Books Request,200,OK,Thread Group 1-5,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2673,0,153
+1782038207514,7437,Generate Token Request,200,OK,Thread Group 1-8,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7437,0,0
+1782038212445,2760,Verify Book Deleted,200,OK,Thread Group 1-14,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/a83589d6-ad70-4da5-8704-61c61552dec2,2760,0,0
+1782038208379,7287,Delete Book Request,204,No Content,Thread Group 1-19,,false,"The operation lasted too long: It took 7,287 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038209940,6360,Delete Book Request,204,No Content,Thread Group 1-17,,false,"The operation lasted too long: It took 6,360 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038213129,3191,Login Request,200,OK,Thread Group 1-11,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3191,0,0
+1782038209150,7939,Generate Token Request,200,OK,Thread Group 1-9,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7939,0,0
+1782038214188,2901,Get All Books Request,200,OK,Thread Group 1-7,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2901,0,282
+1782038213910,3336,Login Request,200,OK,Thread Group 1-12,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3336,0,0
+1782038214093,3179,Login Request,200,OK,Thread Group 1-16,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3179,0,0
+1782038215338,1967,Login Request,200,OK,Thread Group 1-15,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1967,0,0
+1782038212221,5507,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5507,0,0
+1782038216008,2139,Get All Books Request,200,OK,Thread Group 1-8,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2138,0,277
+1782038216226,2169,Login Request,200,OK,Thread Group 1-14,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2169,0,0
+1782038212253,6247,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6247,0,0
+1782038209307,9675,Generate Token Request,200,OK,Thread Group 1-6,text,false,"The operation lasted too long: It took 9,675 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9675,0,0
+1782038213921,5096,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038215088,4357,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4357,0,276
+1782038215542,4278,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4277,0,0
+1782038215566,4847,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038211582,8834,Generate Token Request,200,OK,Thread Group 1-10,text,false,"The operation lasted too long: It took 8,834 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8834,0,0
+1782038218097,2494,Verify Book Deleted,200,OK,Thread Group 1-17,text,true,,1483,419,20,20,https://demoqa.com/Account/v1/User/3d188fd9-f079-4e74-b9a6-96f73885b837,2494,0,0
+1782038217977,2839,Get All Books Request,200,OK,Thread Group 1-9,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2839,0,274
+1782038216155,4812,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4812,0,0
+1782038216567,4687,Generate Token Request,200,OK,Thread Group 1-13,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4687,0,0
+1782038216669,5100,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038216671,5682,Generate Token Request,200,OK,Thread Group 1-11,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5682,0,278
+1782038220635,2692,Get All Books Request,200,OK,Thread Group 1-6,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2692,0,410
+1782038218171,5289,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5288,0,0
+1782038221191,2296,Verify Book Deleted,200,OK,Thread Group 1-18,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/8f02e348-35d7-4740-bcff-dda510d36ed4,2296,0,0
+1782038221023,2478,Get All Books Request,200,OK,Thread Group 1-10,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2477,0,379
+1782038217981,5793,Generate Token Request,200,OK,Thread Group 1-16,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5793,0,0
+1782038219337,4902,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4902,0,0
+1782038221779,2687,Login Request,200,OK,Thread Group 1-17,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2687,0,153
+1782038219637,5470,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5470,0,0
+1782038218158,7525,Generate Token Request,200,OK,Thread Group 1-12,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7525,0,178
+1782038220073,5685,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038223021,3080,Verify Book Deleted,200,OK,Thread Group 1-19,text,true,,916,419,20,20,https://demoqa.com/Account/v1/User/d1b63513-be8f-4077-b9a8-0eaabb50382e,3080,0,0
+1782038223082,3032,Get All Books Request,200,OK,Thread Group 1-13,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3032,0,220
+1782038218700,7651,Add First Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7651,0,0
+1782038223950,2520,Get All Books Request,200,OK,Thread Group 1-11,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2520,0,0
+1782038220350,6296,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6296,0,0
+1782038220337,6480,Add First Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6480,0,0
+1782038222132,5279,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5279,0,0
+1782038225430,2065,Get All Books Request,200,OK,Thread Group 1-16,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2065,0,453
+1782038218471,9681,Generate Token Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 9,681 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9681,0,0
+1782038224737,3920,Login Request,200,OK,Thread Group 1-18,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3920,0,1590
+1782038223816,5327,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5327,0,0
+1782038226440,3619,Verify Book Deleted,200,OK,Thread Group 1-20,text,true,,1412,419,20,20,https://demoqa.com/Account/v1/User/60ceeda8-d033-4663-a190-f14534294a8e,3618,0,285
+1782038226871,3192,Get All Books Request,200,OK,Thread Group 1-12,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3192,0,0
+1782038222308,7817,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7817,0,0
+1782038225660,5202,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5202,0,0
+1782038227279,3808,Login Request,200,OK,Thread Group 1-19,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3808,0,153
+1782038225725,6011,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6011,0,0
+1782038219633,12372,Generate Token Request,200,OK,Thread Group 1-14,text,false,"The operation lasted too long: It took 12,372 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,12372,0,167
+1782038229858,2640,Get All Books Request,200,OK,Thread Group 1-15,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2640,0,145
+1782038225225,7432,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7432,0,0
+1782038226729,6718,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6718,0,0
+1782038226086,7378,Add First Book To Collection Request,201,Created,Thread Group 1-3,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7378,0,0
+1782038230568,2922,Login Request,200,OK,Thread Group 1-20,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2922,0,0
+1782038226537,7405,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7405,0,0
+1782038226996,6952,Add Second Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6952,0,0
+1782038228649,5763,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5763,0,0
+1782038227471,6950,Add First Book To Collection Request,201,Created,Thread Group 1-1,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6950,0,0
+1782038225790,9070,Generate Token Request,200,OK,Thread Group 1-17,text,false,"The operation lasted too long: It took 9,070 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9069,0,0
+1782038232872,1997,Get All Books Request,200,OK,Thread Group 1-14,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1997,0,0
+1782038229848,5079,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5079,0,0
+1782038227887,7595,Add Second Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7595,0,0
+1782038227520,8065,Add First Book To Collection Request,201,Created,Thread Group 1-5,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,8065,0,0
+1782038230444,5200,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5200,0,0
+1782038231492,5053,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5053,0,0
+1782038234862,1794,Get User Collection Request,200,OK,Thread Group 1-2,text,true,,2015,419,20,20,https://demoqa.com/Account/v1/User/26ab3c28-464c-4893-a683-1f44e4028066,1794,0,0
+1782038235590,1246,Get All Books Request,200,OK,Thread Group 1-17,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1246,0,0
+1782038233674,3939,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3939,0,0
+1782038229347,9076,Generate Token Request,200,OK,Thread Group 1-18,text,false,"The operation lasted too long: It took 9,076 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9076,0,0
+1782038233817,4736,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4736,0,0
+1782038232899,5660,Add First Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5660,0,0
+1782038233302,5261,Add First Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5261,0,0
+1782038236453,2292,Get User Collection Request,200,OK,Thread Group 1-4,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/ec0ca917-9c2e-43ca-ba9c-416f6cfedac5,2292,0,0
+1782038233579,5165,Add Second Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5165,0,0
+1782038233952,5117,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5117,0,0
+1782038235366,4311,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4311,0,0
+1782038235042,5129,Add First Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5129,0,0
+1782038235455,4811,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4811,0,0
+1782038235943,4332,Add Second Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4332,0,0
+1782038239203,1918,Get User Collection Request,200,OK,Thread Group 1-3,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/a1e8a32b-3378-49a9-827d-c246356cb306,1918,0,0
+1782038235971,5184,Add Second Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5184,0,0
+1782038235990,5175,Add First Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5175,0,0
+1782038239530,1665,Get All Books Request,200,OK,Thread Group 1-18,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1665,0,0
+1782038235990,5462,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5462,0,0
+1782038232690,9397,Generate Token Request,200,OK,Thread Group 1-19,text,false,"The operation lasted too long: It took 9,397 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9397,0,0
+1782038237346,5335,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5335,0,0
+1782038241718,1683,Get User Collection Request,200,OK,Thread Group 1-5,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8ad5c043-80de-43f8-af60-d97e4c789ccf,1683,0,0
+1782038238068,5441,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038239010,5166,Add Second Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5166,0,0
+1782038238283,5924,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5924,0,0
+1782038238909,5332,Add First Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5332,0,0
+1782038242273,2160,Get User Collection Request,200,OK,Thread Group 1-1,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/824c7cd3-3494-4f6b-9b5a-2933611d3d8c,2160,0,0
+1782038239632,5265,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5265,0,0
+1782038243678,1222,Get All Books Request,200,OK,Thread Group 1-19,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1222,0,0
+1782038239871,5038,Add Second Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5038,0,0
+1782038239913,4998,Add First Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4998,0,0
+1782038240977,3936,Add First Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3936,0,0
+1782038241017,3896,Add Second Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3896,0,0
+1782038241065,3931,Add First Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3931,0,0
+1782038239787,5669,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038233981,11746,Generate Token Request,200,OK,Thread Group 1-20,text,false,"The operation lasted too long: It took 11,746 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,11746,0,0
+1782038242119,3649,Add Second Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3649,0,0
+1782038244830,1176,Get User Collection Request,200,OK,Thread Group 1-7,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/46b9ccf3-330e-4847-98b2-2f2b0782918a,1176,0,0
+1782038242061,4037,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038242980,3606,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3606,0,0
+1782038243272,3840,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3840,0,0
+1782038246188,1333,Get User Collection Request,200,OK,Thread Group 1-6,text,true,,2589,419,20,20,https://demoqa.com/Account/v1/User/6e0b4357-393c-4a2f-96de-61c4d727a29d,1333,0,0
+1782038246401,1191,Get All Books Request,200,OK,Thread Group 1-20,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1191,0,0
+1782038243667,4000,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4000,0,0
+1782038244900,2923,Add First Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2923,0,0
+1782038246419,1410,Get User Collection Request,200,OK,Thread Group 1-9,text,true,,2051,419,20,20,https://demoqa.com/Account/v1/User/0d9a93f7-f79d-4e68-822d-2345da7fb440,1410,0,0
+1782038246548,1393,Get User Collection Request,200,OK,Thread Group 1-8,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/6e4aa447-a90d-4900-96ab-6f93b0328cff,1393,0,0
+1782038245068,2946,Add Second Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2946,0,0
+1782038244256,3874,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038245439,2696,Add Second Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2696,0,0
+1782038244764,3598,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038245519,2847,Add Second Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2847,0,0
+1782038245806,2561,Add Second Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2561,0,0
+1782038246019,2806,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038246083,3165,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038246390,2861,Add First Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2861,0,0
+1782038248472,1223,Get User Collection Request,200,OK,Thread Group 1-13,text,true,,2571,419,20,20,https://demoqa.com/Account/v1/User/ae094d5e-dac6-45e7-af79-89d54bcb8ddf,1223,0,0
+1782038246107,3684,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3684,0,0
+1782038248750,1124,Get User Collection Request,200,OK,Thread Group 1-16,text,true,,3205,419,20,20,https://demoqa.com/Account/v1/User/817928a1-f7f5-45cc-a3d6-f5c151f4d98f,1124,0,0
+1782038248857,1230,Get User Collection Request,200,OK,Thread Group 1-10,text,true,,2563,419,20,20,https://demoqa.com/Account/v1/User/a8fb5b1c-b3f7-416c-8a35-b645099a98e2,1230,0,0
+1782038246362,3881,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038247331,3147,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038247832,2700,Add First Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2700,0,0
+1782038248014,3038,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3038,0,0
+1782038249883,1214,Verify Book Deleted,200,OK,Thread Group 1-4,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/ec0ca917-9c2e-43ca-ba9c-416f6cfedac5,1214,0,0
+1782038248169,3019,Add Second Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3019,0,0
+1782038248400,2805,Add First Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2805,0,0
+1782038249908,1364,Verify Book Deleted,200,OK,Thread Group 1-2,text,true,,880,419,20,20,https://demoqa.com/Account/v1/User/26ab3c28-464c-4893-a683-1f44e4028066,1364,0,0
+1782038250358,1032,Get User Collection Request,200,OK,Thread Group 1-11,text,true,,1985,419,20,20,https://demoqa.com/Account/v1/User/7ecdb062-cbf2-424f-abee-b39757e04424,1032,0,0
+1782038248144,3402,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038248169,3765,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3765,0,0
+1782038248452,3927,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038251392,1206,Verify Book Deleted,200,OK,Thread Group 1-3,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/a1e8a32b-3378-49a9-827d-c246356cb306,1206,0,0
+1782038249034,3796,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038249657,3601,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038249649,4157,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038252103,2034,Login Request,200,OK,Thread Group 1-4,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2034,0,0
+1782038250525,4081,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038252168,2724,Get User Collection Request,200,OK,Thread Group 1-12,text,true,,2015,419,20,20,https://demoqa.com/Account/v1/User/abcf60be-a00b-4357-b457-38ff04b1da85,2724,0,0
+1782038250701,4382,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038250604,4583,Add Second Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4583,0,0
+1782038251906,3404,Login Request,200,OK,Thread Group 1-2,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3404,0,0
+1782038250885,4733,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4733,0,0
+1782038250978,5285,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038252803,3502,Login Request,200,OK,Thread Group 1-3,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3502,0,0
+1782038254016,2512,Verify Book Deleted,200,OK,Thread Group 1-5,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/8ad5c043-80de-43f8-af60-d97e4c789ccf,2512,0,0
+1782038251689,4845,Add Second Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4845,0,0
+1782038254720,1960,Verify Book Deleted,200,OK,Thread Group 1-1,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/824c7cd3-3494-4f6b-9b5a-2933611d3d8c,1960,0,0
+1782038255179,1589,Verify Book Deleted,200,OK,Thread Group 1-7,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/46b9ccf3-330e-4847-98b2-2f2b0782918a,1589,0,0
+1782038251050,5818,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038251822,5504,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038252031,5301,Add First Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5301,0,0
+1782038252157,5601,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5601,0,0
+1782038252677,5797,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038256695,1909,Get User Collection Request,200,OK,Thread Group 1-15,text,true,,3096,419,20,20,https://demoqa.com/Account/v1/User/099ee999-b131-4c6f-84aa-f497163cc675,1909,0,0
+1782038255789,2834,Generate Token Request,200,OK,Thread Group 1-4,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,2834,0,0
+1782038252989,6203,Delete Book Request,204,No Content,Thread Group 1-11,,false,"The operation lasted too long: It took 6,203 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038256855,2735,Login Request,200,OK,Thread Group 1-1,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2735,0,0
+1782038253031,6579,Add Second Book To Collection Request,201,Created,Thread Group 1-17,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6579,0,0
+1782038253756,6172,Delete Book Request,204,No Content,Thread Group 1-9,,false,"The operation lasted too long: It took 6,172 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038257211,2819,Login Request,200,OK,Thread Group 1-5,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2819,0,0
+1782038258204,2265,Get User Collection Request,200,OK,Thread Group 1-14,text,true,,2546,419,20,20,https://demoqa.com/Account/v1/User/475c4ae9-dc82-45e8-98ee-fe9f62d9da17,2265,0,0
+1782038255283,5355,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038256831,4128,Generate Token Request,200,OK,Thread Group 1-2,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4128,0,0
+1782038258435,2554,Verify Book Deleted,200,OK,Thread Group 1-6,text,true,,1455,419,20,20,https://demoqa.com/Account/v1/User/6e0b4357-393c-4a2f-96de-61c4d727a29d,2554,0,0
+1782038256679,4910,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038259745,1850,Get All Books Request,200,OK,Thread Group 1-4,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1850,0,0
+1782038259825,2254,Verify Book Deleted,200,OK,Thread Group 1-8,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/6e4aa447-a90d-4900-96ab-6f93b0328cff,2254,0,0
+1782038259911,2308,Get User Collection Request,200,OK,Thread Group 1-17,text,true,,2617,419,20,20,https://demoqa.com/Account/v1/User/ed41c3b5-47b1-42dc-af78-df5538233a4d,2308,0,0
+1782038256465,5754,Add First Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5754,0,0
+1782038258242,3986,Login Request,200,OK,Thread Group 1-7,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3986,0,0
+1782038256893,5558,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038261009,1488,Verify Book Deleted,200,OK,Thread Group 1-9,text,true,,916,419,20,20,https://demoqa.com/Account/v1/User/0d9a93f7-f79d-4e68-822d-2345da7fb440,1488,0,0
+1782038257730,5501,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038257390,6139,Generate Token Request,200,OK,Thread Group 1-3,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6139,0,0
+1782038258560,4993,Add First Book To Collection Request,201,Created,Thread Group 1-20,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4992,0,0
+1782038258775,4782,Add Second Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4782,0,0
+1782038259723,4196,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038262746,1606,Get All Books Request,200,OK,Thread Group 1-2,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1606,0,0
+1782038261129,3606,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038262395,3001,Login Request,200,OK,Thread Group 1-6,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3001,0,0
+1782038261622,4018,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038259932,6314,Generate Token Request,200,OK,Thread Group 1-1,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6314,0,0
+1782038263469,3114,Verify Book Deleted,200,OK,Thread Group 1-10,text,true,,1429,419,20,20,https://demoqa.com/Account/v1/User/a8fb5b1c-b3f7-416c-8a35-b645099a98e2,3114,0,0
+1782038261836,4813,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038263003,3891,Login Request,200,OK,Thread Group 1-9,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3891,0,0
+1782038263477,3460,Login Request,200,OK,Thread Group 1-8,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3460,0,0
+1782038264063,2959,Verify Book Deleted,200,OK,Thread Group 1-16,text,true,,2071,419,20,20,https://demoqa.com/Account/v1/User/817928a1-f7f5-45cc-a3d6-f5c151f4d98f,2959,0,0
+1782038264263,3079,Get User Collection Request,200,OK,Thread Group 1-18,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8b104011-49a0-42ef-8a1e-6a3c7d499321,3078,0,0
+1782038264464,2878,Get All Books Request,200,OK,Thread Group 1-3,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2877,0,0
+1782038264415,2951,Verify Book Deleted,200,OK,Thread Group 1-13,text,true,,1437,419,20,20,https://demoqa.com/Account/v1/User/ae094d5e-dac6-45e7-af79-89d54bcb8ddf,2951,0,0
+1782038264605,3119,Verify Book Deleted,200,OK,Thread Group 1-11,text,true,,850,419,20,20,https://demoqa.com/Account/v1/User/7ecdb062-cbf2-424f-abee-b39757e04424,3119,0,0
+1782038262745,5045,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5045,0,0
+1782038262223,5829,Add Second Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5829,0,0
+1782038266391,1921,Verify Book Deleted,200,OK,Thread Group 1-12,text,true,,880,419,20,20,https://demoqa.com/Account/v1/User/abcf60be-a00b-4357-b457-38ff04b1da85,1921,0,0
+1782038266487,1835,Get All Books Request,200,OK,Thread Group 1-1,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1835,0,0
+1782038263060,5468,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038267351,1418,Login Request,200,OK,Thread Group 1-10,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1418,0,0
+1782038261913,7233,Generate Token Request,200,OK,Thread Group 1-5,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7233,0,0
+1782038267797,1472,Login Request,200,OK,Thread Group 1-16,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1472,0,0
+1782038267966,1623,Login Request,200,OK,Thread Group 1-13,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1623,0,0
+1782038265644,4487,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038265663,4839,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4839,0,0
+1782038263077,7627,Generate Token Request,200,OK,Thread Group 1-7,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7627,0,0
+1782038268582,2543,Get User Collection Request,200,OK,Thread Group 1-19,text,true,,2026,419,20,20,https://demoqa.com/Account/v1/User/12152549-1bca-4c00-9ea3-a71788c6ab75,2543,0,0
+1782038264553,6577,Add Second Book To Collection Request,201,Created,Thread Group 1-20,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6577,0,0
+1782038267796,4376,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038268880,4469,Login Request,200,OK,Thread Group 1-11,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,4469,0,0
+1782038269487,4080,Get All Books Request,200,OK,Thread Group 1-5,text,false,"The operation lasted too long: It took 4,080 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,4080,0,0
+1782038269313,4440,Login Request,200,OK,Thread Group 1-12,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,4440,0,0
+1782038266151,7771,Generate Token Request,200,OK,Thread Group 1-6,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7771,0,0
+1782038270638,3579,Verify Book Deleted,200,OK,Thread Group 1-15,text,true,,1962,419,20,20,https://demoqa.com/Account/v1/User/099ee999-b131-4c6f-84aa-f497163cc675,3579,0,0
+1782038268274,6352,Delete Book Request,204,No Content,Thread Group 1-18,,false,"The operation lasted too long: It took 6,352 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038267510,7590,Generate Token Request,200,OK,Thread Group 1-9,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7590,0,0
+1782038268712,8355,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8355,0,0
+1782038271674,5402,Get All Books Request,200,OK,Thread Group 1-7,text,false,"The operation lasted too long: It took 5,402 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,5402,0,0
+1782038267906,9243,Generate Token Request,200,OK,Thread Group 1-8,text,false,"The operation lasted too long: It took 9,243 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9243,0,0
+1782038271771,5600,Get User Collection Request,200,OK,Thread Group 1-20,text,false,"The operation lasted too long: It took 5,600 milliseconds, but should not have lasted longer than 4,000 milliseconds.",1465,419,20,20,https://demoqa.com/Account/v1/User/73c7fb3c-5e19-41a5-9487-24f0ff5f7a80,5600,0,0
+1782038268296,9524,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,9524,0,0
+1782038269057,9336,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,9336,0,0
+1782038273937,4808,Get All Books Request,200,OK,Thread Group 1-6,text,false,"The operation lasted too long: It took 4,808 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,4808,0,0
+1782038273637,5108,Verify Book Deleted,200,OK,Thread Group 1-14,text,false,,1412,419,20,20,https://demoqa.com/Account/v1/User/475c4ae9-dc82-45e8-98ee-fe9f62d9da17,5108,0,0
+1782038269313,9645,Delete Book Request,204,No Content,Thread Group 1-17,,false,"The operation lasted too long: It took 9,645 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038269696,9867,Generate Token Request,200,OK,Thread Group 1-10,text,false,"The operation lasted too long: It took 9,867 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9867,0,0
+1782038274609,5799,Login Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 5,799 milliseconds, but should not have lasted longer than 5,000 milliseconds.",624,322,20,20,https://demoqa.com/Account/v1/Login,5799,0,0
+1782038270102,10895,Generate Token Request,200,OK,Thread Group 1-16,text,false,"The operation lasted too long: It took 10,895 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,10895,0,0
+1782038276922,4819,Get All Books Request,200,OK,Thread Group 1-9,text,false,"The operation lasted too long: It took 4,819 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,4819,0,0
+1782038270904,10904,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,10904,0,169
+1782038272920,9486,Delete Book Request,204,No Content,Thread Group 1-19,,false,"The operation lasted too long: It took 9,486 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038279039,3959,Get All Books Request,200,OK,Thread Group 1-8,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3959,0,195
+1782038280403,2870,Get All Books Request,200,OK,Thread Group 1-10,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2870,0,0
+1782038273994,9583,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,9583,0,323
+1782038281275,2595,Get All Books Request,200,OK,Thread Group 1-16,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2595,0,0
+1782038280563,3403,Verify Book Deleted,200,OK,Thread Group 1-17,text,true,,1483,419,20,20,https://demoqa.com/Account/v1/User/ed41c3b5-47b1-42dc-af78-df5538233a4d,3403,0,0
+1782038270801,13402,Generate Token Request,200,OK,Thread Group 1-13,text,false,"The operation lasted too long: It took 13,402 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,13402,0,0
+1782038280322,4628,Login Request,200,OK,Thread Group 1-14,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,4628,0,143
+1782038276449,8816,Delete Book Request,204,No Content,Thread Group 1-18,,false,"The operation lasted too long: It took 8,816 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038278126,7586,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7586,0,280
+1782038278688,7486,Delete Book Request,204,No Content,Thread Group 1-20,,false,"The operation lasted too long: It took 7,486 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038274261,11918,Generate Token Request,200,OK,Thread Group 1-12,text,false,"The operation lasted too long: It took 11,918 milliseconds, but should not have lasted longer than 8,000 milliseconds.",329,330,20,20,https://demoqa.com/Account/v1/GenerateToken,11918,0,0
+1782038278565,8117,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8117,0,185
+1782038279956,7206,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7206,0,187
+1782038278297,9077,Add First Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,9077,0,222
+1782038285401,2438,Get All Books Request,200,OK,Thread Group 1-13,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2438,0,504
+1782038280415,7566,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7566,0,0
+1782038281899,6615,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6615,0,228
+1782038274476,14108,Generate Token Request,200,OK,Thread Group 1-11,text,false,"The operation lasted too long: It took 14,108 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,14108,0,0
+1782038286122,3485,Login Request,200,OK,Thread Group 1-17,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3485,0,556
+1782038283624,6298,Delete Book Request,204,No Content,Thread Group 1-19,,false,"The operation lasted too long: It took 6,298 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038286591,3443,Verify Book Deleted,200,OK,Thread Group 1-18,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/8b104011-49a0-42ef-8a1e-6a3c7d499321,3443,0,634
+1782038283923,6555,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6555,0,0
+1782038283178,7306,Add First Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7306,0,0
+1782038285066,5943,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5943,0,516
+1782038285580,5992,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5992,0,0
+1782038287758,3823,Get All Books Request,200,OK,Thread Group 1-12,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3822,0,508
+1782038282004,10179,Generate Token Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 10,179 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,10179,0,0
+1782038289343,2864,Get All Books Request,200,OK,Thread Group 1-11,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2864,0,152
+1782038285826,6671,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6671,0,351
+1782038290616,2130,Login Request,200,OK,Thread Group 1-18,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2130,0,0
+1782038286746,6393,Add First Book To Collection Request,201,Created,Thread Group 1-3,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6393,0,0
+1782038291093,2048,Verify Book Deleted,200,OK,Thread Group 1-19,text,true,,891,419,20,20,https://demoqa.com/Account/v1/User/12152549-1bca-4c00-9ea3-a71788c6ab75,2048,0,365
+1782038287730,5686,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,525
+1782038288293,5516,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5516,0,0
+1782038288606,5804,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5804,0,0
+1782038288206,6401,Add Second Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6401,0,0
+1782038288054,6585,Add First Book To Collection Request,201,Created,Thread Group 1-1,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6585,0,0
+1782038292779,2077,Pre-Clean Delete Book1 Request,401,Unauthorized,Thread Group 1-12,text,true,,302,359,20,20,https://demoqa.com/BookStore/v1/Book,2077,0,0
+1782038288900,6073,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6073,0,0
+1782038286438,8785,Generate Token Request,200,OK,Thread Group 1-14,text,false,"The operation lasted too long: It took 8,785 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8785,0,0
+1782038289913,5759,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5759,0,141
+1782038294071,2123,Get All Books Request,200,OK,Thread Group 1-15,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2123,0,200
+1782038293933,2279,Login Request,200,OK,Thread Group 1-19,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2279,0,0
+1782038290797,5553,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5553,0,0
+1782038290629,5727,Add Second Book To Collection Request,201,Created,Thread Group 1-2,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5727,0,0
+1782038294888,2086,Get User Collection Request,200,OK,Thread Group 1-4,text,true,,2533,419,20,20,https://demoqa.com/Account/v1/User/5418b295-8d82-4f72-b979-650f7af93d3f,2086,0,0
+1782038295019,2140,Verify Book Deleted,200,OK,Thread Group 1-20,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/73c7fb3c-5e19-41a5-9487-24f0ff5f7a80,2140,0,0
+1782038292280,5049,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5049,0,0
+1782038293378,4508,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4508,0,0
+1782038291108,6814,Generate Token Request,200,OK,Thread Group 1-17,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6814,0,0
+1782038292610,5314,Add First Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5314,0,0
+1782038296717,1211,Get All Books Request,200,OK,Thread Group 1-14,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1211,0,0
+1782038296083,2093,Pre-Clean Delete Book2 Request,401,Unauthorized,Thread Group 1-12,text,true,,302,359,20,20,https://demoqa.com/BookStore/v1/Book,2093,0,0
+1782038297261,1057,Get User Collection Request,200,OK,Thread Group 1-2,text,true,,2026,419,20,20,https://demoqa.com/Account/v1/User/f125aa6c-10fa-432a-8166-f6460cb2e274,1057,0,0
+1782038294449,4114,Add First Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4114,0,0
+1782038295100,3472,Add Second Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3472,0,0
+1782038294713,3883,Add Second Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3883,0,0
+1782038293891,4802,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4802,0,0
+1782038295446,3449,Add First Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3449,0,0
+1782038298009,1191,Login Request,200,OK,Thread Group 1-20,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1191,0,0
+1782038295481,3937,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3937,0,0
+1782038299094,689,Get All Books Request,200,OK,Thread Group 1-17,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,689,0,0
+1782038297649,2250,Add First Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2250,0,0
+1782038296765,3545,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3545,0,0
+1782038297846,2477,Add First Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2477,0,0
+1782038299462,1213,Add First Book To Collection Request,401,Unauthorized,Thread Group 1-12,text,false,Test failed: code expected to contain /201/,302,345,20,20,https://demoqa.com/BookStore/v1/Books,1212,0,0
+1782038298042,2908,Add First Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2908,0,0
+1782038299968,1276,Get User Collection Request,200,OK,Thread Group 1-1,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/a16102f9-8513-4a48-b0ed-60511cdf1d72,1276,0,0
+1782038298743,2667,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038298736,2678,Add First Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2678,0,0
+1782038294021,7662,Generate Token Request,200,OK,Thread Group 1-18,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7662,0,0
+1782038300451,1249,Get User Collection Request,200,OK,Thread Group 1-3,text,true,,2026,419,20,20,https://demoqa.com/Account/v1/User/f3d5ddf4-b135-4520-9c2d-8b525fe838d9,1248,0,0
+1782038299125,2937,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,2937,0,0
+1782038298796,3396,Add Second Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3396,0,0
+1782038299193,3045,Add Second Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3045,0,0
+1782038301373,1139,Add Second Book To Collection Request,401,Unauthorized,Thread Group 1-12,text,false,Test failed: code expected to contain /201/,302,345,20,20,https://demoqa.com/BookStore/v1/Books,1139,0,0
+1782038299471,3147,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3147,0,0
+1782038299692,2985,Add First Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2985,0,0
+1782038301742,1186,Get All Books Request,200,OK,Thread Group 1-18,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1186,0,0
+1782038299739,3240,Add Second Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3240,0,0
+1782038299792,3506,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038300846,2784,Add Second Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2784,0,0
+1782038300681,2979,Add Second Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2979,0,0
+1782038297665,6348,Generate Token Request,200,OK,Thread Group 1-19,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6348,0,0
+1782038300601,3447,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3447,0,0
+1782038303137,1180,Get User Collection Request,200,OK,Thread Group 1-7,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/f7c63926-9023-4da4-bc62-01363f8bba34,1180,0,0
+1782038301397,3330,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3330,0,0
+1782038303346,1416,Get User Collection Request,401,Unauthorized,Thread Group 1-12,text,false,Test failed: code expected to contain /200/,302,262,20,20,https://demoqa.com/Account/v1/User/3b998bb4-5790-4427-b22b-0a6094eb34a1,1416,0,0
+1782038301692,3079,Add Second Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3079,0,0
+1782038303761,1240,Get User Collection Request,200,OK,Thread Group 1-5,text,true,,2015,419,20,20,https://demoqa.com/Account/v1/User/989a8c82-3b2e-4188-afe3-a5228e7abc8c,1240,0,0
+1782038302241,3161,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038304071,1682,Get User Collection Request,200,OK,Thread Group 1-9,text,true,,1985,419,20,20,https://demoqa.com/Account/v1/User/c00b3e31-dca5-475e-9e21-c5c24662c13a,1682,0,0
+1782038304398,1626,Get User Collection Request,200,OK,Thread Group 1-6,text,true,,2051,419,20,20,https://demoqa.com/Account/v1/User/d4e38adb-483b-464f-a54c-6c7b49bc9ce6,1626,0,0
+1782038302679,3345,Add Second Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3345,0,0
+1782038302389,3952,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038304742,1605,Get All Books Request,200,OK,Thread Group 1-19,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1605,0,0
+1782038304655,1703,Get User Collection Request,200,OK,Thread Group 1-8,text,true,,2015,419,20,20,https://demoqa.com/Account/v1/User/32b62136-68a9-4d70-a308-384a237f32b4,1703,0,0
+1782038305178,1676,Delete Book Request,401,Unauthorized,Thread Group 1-12,text,false,Test failed: code expected to contain /204/,302,359,20,20,https://demoqa.com/BookStore/v1/Book,1676,0,0
+1782038299924,7084,Generate Token Request,200,OK,Thread Group 1-20,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7084,0,0
+1782038303051,3978,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038305465,1739,Get User Collection Request,200,OK,Thread Group 1-10,text,true,,1985,419,20,20,https://demoqa.com/Account/v1/User/6a409fcd-e979-4dcb-ac36-afe4ceb8652f,1739,0,0
+1782038303842,3512,Add Second Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3512,0,0
+1782038303966,3671,Add First Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3671,0,0
+1782038303161,4630,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4630,0,0
+1782038304003,4079,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038307308,868,Get User Collection Request,200,OK,Thread Group 1-16,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/662374bc-a9d7-4be4-b98b-5ebfbbe2c474,868,0,0
+1782038304868,3591,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038307542,1091,Get All Books Request,200,OK,Thread Group 1-20,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1091,0,0
+1782038304956,3837,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3837,0,0
+1782038307756,1204,Get User Collection Request,200,OK,Thread Group 1-13,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/6d947d4e-e11d-4bf6-bf49-c7427d59284f,1204,0,0
+1782038306256,2849,Add First Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2849,0,0
+1782038307760,1363,Verify Book Deleted,200,OK,Thread Group 1-4,text,true,,1399,419,20,20,https://demoqa.com/Account/v1/User/5418b295-8d82-4f72-b979-650f7af93d3f,1363,0,0
+1782038305342,3825,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3825,0,0
+1782038306323,3189,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038306459,3291,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038309163,906,Delete Book Request,401,Unauthorized,Thread Group 1-12,text,false,Test failed: code expected to contain /204/,302,359,20,20,https://demoqa.com/BookStore/v1/Book,906,0,0
+1782038306563,3550,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038307268,3152,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038309593,1001,Verify Book Deleted,200,OK,Thread Group 1-2,text,true,,891,419,20,20,https://demoqa.com/Account/v1/User/f125aa6c-10fa-432a-8166-f6460cb2e274,1001,0,0
+1782038307516,3401,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038307527,3953,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038310107,1390,Login Request,200,OK,Thread Group 1-4,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1390,0,0
+1782038310498,1321,Verify Book Deleted,200,OK,Thread Group 1-1,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/a16102f9-8513-4a48-b0ed-60511cdf1d72,1321,0,0
+1782038308855,2972,Add Second Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2972,0,0
+1782038307828,4247,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4247,0,0
+1782038308180,4113,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038311398,1077,Verify Book Deleted,401,Unauthorized,Thread Group 1-12,text,false,,302,262,20,20,https://demoqa.com/Account/v1/User/3b998bb4-5790-4427-b22b-0a6094eb34a1,1077,0,0
+1782038309211,3277,Add First Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3277,0,0
+1782038309646,2988,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038311566,1389,Verify Book Deleted,200,OK,Thread Group 1-3,text,true,,891,419,20,20,https://demoqa.com/Account/v1/User/f3d5ddf4-b135-4520-9c2d-8b525fe838d9,1389,0,0
+1782038309715,3492,Add Second Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3492,0,0
+1782038309731,3576,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3576,0,0
+1782038311549,1777,Login Request,200,OK,Thread Group 1-2,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1777,0,0
+1782038309861,3684,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038309974,4068,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4068,0,0
+1782038310104,4496,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038310026,4585,Add First Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4584,0,0
+1782038311824,3177,Generate Token Request,200,OK,Thread Group 1-4,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,3177,0,0
+1782038313306,2055,Get User Collection Request,200,OK,Thread Group 1-11,text,true,,2069,419,20,20,https://demoqa.com/Account/v1/User/a8f8a7da-ef9e-40dd-a3fb-12a7bdf30289,2054,0,0
+1782038310433,5060,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038312283,3810,Login Request,200,OK,Thread Group 1-1,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3810,0,0
+1782038314110,2017,Get User Collection Request,200,OK,Thread Group 1-15,text,true,,2015,419,20,20,https://demoqa.com/Account/v1/User/bb430e20-b6e8-4b50-9c7b-9a096d218aed,2017,0,0
+1782038313501,2890,Login Request,200,OK,Thread Group 1-12,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2890,0,0
+1782038310592,5943,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038314546,2221,Verify Book Deleted,200,OK,Thread Group 1-7,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/f7c63926-9023-4da4-bc62-01363f8bba34,2221,0,0
+1782038314342,2757,Login Request,200,OK,Thread Group 1-3,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2757,0,0
+1782038312160,5078,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038315299,2158,Get All Books Request,200,OK,Thread Group 1-4,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2158,0,0
+1782038313921,3934,Generate Token Request,200,OK,Thread Group 1-2,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,3934,0,0
+1782038312216,5735,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038312772,5199,Add Second Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5199,0,0
+1782038316115,1863,Verify Book Deleted,200,OK,Thread Group 1-9,text,true,,850,419,20,20,https://demoqa.com/Account/v1/User/c00b3e31-dca5-475e-9e21-c5c24662c13a,1863,0,0
+1782038312923,5514,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038317455,1015,Login Request,200,OK,Thread Group 1-7,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1015,0,0
+1782038317618,1080,Verify Book Deleted,200,OK,Thread Group 1-5,text,true,,880,419,20,20,https://demoqa.com/Account/v1/User/989a8c82-3b2e-4188-afe3-a5228e7abc8c,1080,0,0
+1782038317893,1082,Verify Book Deleted,200,OK,Thread Group 1-8,text,true,,880,419,20,20,https://demoqa.com/Account/v1/User/32b62136-68a9-4d70-a308-384a237f32b4,1082,0,0
+1782038313458,5600,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5600,0,0
+1782038314893,4573,Add First Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4573,0,0
+1782038314728,4765,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038315050,5007,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5007,0,0
+1782038317797,2443,Generate Token Request,200,OK,Thread Group 1-1,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,2443,0,0
+1782038316834,3655,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038318552,2028,Get All Books Request,200,OK,Thread Group 1-2,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2028,0,0
+1782038317340,3809,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038315733,5520,Add Second Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5520,0,0
+1782038317610,4325,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038318865,3477,Login Request,200,OK,Thread Group 1-9,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3476,0,0
+1782038317939,4911,Generate Token Request,200,OK,Thread Group 1-12,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4911,0,0
+1782038319945,3240,Verify Book Deleted,200,OK,Thread Group 1-6,text,true,,916,419,20,20,https://demoqa.com/Account/v1/User/d4e38adb-483b-464f-a54c-6c7b49bc9ce6,3240,0,0
+1782038319955,3655,Verify Book Deleted,200,OK,Thread Group 1-10,text,true,,850,419,20,20,https://demoqa.com/Account/v1/User/6a409fcd-e979-4dcb-ac36-afe4ceb8652f,3655,0,0
+1782038318782,5191,Get User Collection Request,200,OK,Thread Group 1-14,text,false,"The operation lasted too long: It took 5,191 milliseconds, but should not have lasted longer than 4,000 milliseconds.",2051,419,20,20,https://demoqa.com/Account/v1/User/e191130c-bfc8-44f7-a832-4efbd4f7d57c,5191,0,0
+1782038320244,3801,Login Request,200,OK,Thread Group 1-5,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3801,0,0
+1782038319719,5299,Verify Book Deleted,200,OK,Thread Group 1-16,text,false,,329,419,20,20,https://demoqa.com/Account/v1/User/662374bc-a9d7-4be4-b98b-5ebfbbe2c474,5299,0,0
+1782038321076,3980,Get All Books Request,200,OK,Thread Group 1-1,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3980,0,0
+1782038320623,4690,Login Request,200,OK,Thread Group 1-8,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,4689,0,0
+1782038318243,7614,Generate Token Request,200,OK,Thread Group 1-3,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7614,0,0
+1782038322076,3953,Get User Collection Request,200,OK,Thread Group 1-17,text,true,,2013,419,20,20,https://demoqa.com/Account/v1/User/952852a5-3a34-4a8f-a489-578e2de04d32,3953,0,0
+1782038322372,3775,Verify Book Deleted,200,OK,Thread Group 1-13,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/6d947d4e-e11d-4bf6-bf49-c7427d59284f,3775,0,0
+1782038324298,1978,Get All Books Request,200,OK,Thread Group 1-12,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1978,0,0
+1782038324372,1908,Login Request,200,OK,Thread Group 1-6,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1908,0,0
+1782038318547,8161,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8160,0,0
+1782038325357,1990,Login Request,200,OK,Thread Group 1-10,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1990,0,0
+1782038321457,5978,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5978,0,0
+1782038319728,8113,Generate Token Request,200,OK,Thread Group 1-7,text,false,"The operation lasted too long: It took 8,113 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8113,0,0
+1782038322075,5850,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038322401,6184,Delete Book Request,204,No Content,Thread Group 1-11,,false,"The operation lasted too long: It took 6,184 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038320204,8497,Add Second Book To Collection Request,201,Created,Thread Group 1-18,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,8497,0,0
+1782038320669,8036,Add First Book To Collection Request,201,Created,Thread Group 1-19,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,8036,0,0
+1782038326049,2676,Get All Books Request,200,OK,Thread Group 1-3,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2676,0,0
+1782038326119,3722,Login Request,200,OK,Thread Group 1-16,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3722,0,0
+1782038323701,6155,Generate Token Request,200,OK,Thread Group 1-9,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6155,0,0
+1782038325130,5616,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038328469,2340,Get All Books Request,200,OK,Thread Group 1-7,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2340,0,0
+1782038327386,3477,Login Request,200,OK,Thread Group 1-13,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3477,0,0
+1782038324981,6662,Generate Token Request,200,OK,Thread Group 1-5,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6662,0,0
+1782038329377,3823,Get User Collection Request,200,OK,Thread Group 1-18,text,true,,2026,419,20,20,https://demoqa.com/Account/v1/User/237beb1a-fc9d-433d-83c6-57672d875c8f,3823,0,0
+1782038329759,3560,Verify Book Deleted,200,OK,Thread Group 1-11,text,true,,934,419,20,20,https://demoqa.com/Account/v1/User/a8f8a7da-ef9e-40dd-a3fb-12a7bdf30289,3560,0,0
+1782038320993,12455,Add First Book To Collection Request,201,Created,Thread Group 1-20,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,12455,0,0
+1782038329025,4592,Verify Book Deleted,200,OK,Thread Group 1-15,text,false,,880,419,20,20,https://demoqa.com/Account/v1/User/bb430e20-b6e8-4b50-9c7b-9a096d218aed,4592,0,0
+1782038325734,7969,Generate Token Request,200,OK,Thread Group 1-8,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7969,0,0
+1782038325908,8019,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8019,0,0
+1782038326854,7465,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7465,0,0
+1782038330435,3888,Get All Books Request,200,OK,Thread Group 1-9,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3888,0,0
+1782038327130,7712,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7712,0,0
+1782038331730,3119,Get All Books Request,200,OK,Thread Group 1-5,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3119,0,0
+1782038327566,7363,Generate Token Request,200,OK,Thread Group 1-6,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7363,0,0
+1782038328128,7341,Delete Book Request,204,No Content,Thread Group 1-17,,false,"The operation lasted too long: It took 7,341 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038329335,6544,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6544,0,0
+1782038328481,7714,Generate Token Request,200,OK,Thread Group 1-10,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7714,0,0
+1782038330032,6269,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6269,0,0
+1782038334727,1582,Get All Books Request,200,OK,Thread Group 1-8,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1582,0,0
+1782038334490,2165,Login Request,200,OK,Thread Group 1-11,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2165,0,0
+1782038329272,7429,Add Second Book To Collection Request,201,Created,Thread Group 1-19,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7429,0,0
+1782038331658,5362,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038334942,2447,Login Request,200,OK,Thread Group 1-15,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2447,0,0
+1782038331860,5949,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5949,0,0
+1782038329947,8545,Generate Token Request,200,OK,Thread Group 1-16,text,false,"The operation lasted too long: It took 8,545 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8544,0,0
+1782038336389,2108,Get All Books Request,200,OK,Thread Group 1-6,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2108,0,0
+1782038336487,2041,Get All Books Request,200,OK,Thread Group 1-10,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2041,0,0
+1782038337155,2254,Get User Collection Request,200,OK,Thread Group 1-19,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8156d9af-78be-4a82-9455-dca27459182b,2254,0,0
+1782038335242,4622,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038337805,2394,Verify Book Deleted,200,OK,Thread Group 1-14,text,true,,916,419,20,20,https://demoqa.com/Account/v1/User/e191130c-bfc8-44f7-a832-4efbd4f7d57c,2394,0,0
+1782038335070,5572,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5572,0,190
+1782038331712,9208,Generate Token Request,200,OK,Thread Group 1-13,text,false,"The operation lasted too long: It took 9,208 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9208,0,0
+1782038334811,6114,Add Second Book To Collection Request,201,Created,Thread Group 1-20,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6114,0,0
+1782038335286,5901,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5901,0,0
+1782038335714,6039,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6039,0,0
+1782038339735,2285,Get All Books Request,200,OK,Thread Group 1-16,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2285,0,0
+1782038336363,5861,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5861,0,0
+1782038335876,6566,Add First Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6566,0,0
+1782038337693,4817,Generate Token Request,200,OK,Thread Group 1-11,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4817,0,0
+1782038337016,5798,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038340966,1948,Login Request,200,OK,Thread Group 1-14,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1948,0,235
+1782038336463,6867,Add First Book To Collection Request,201,Created,Thread Group 1-2,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6867,0,248
+1782038335156,8366,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8366,0,0
+1782038341711,1860,Get User Collection Request,200,OK,Thread Group 1-20,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/5a501769-2d84-4c00-bbb3-872eed28009c,1860,0,0
+1782038342186,1670,Get All Books Request,200,OK,Thread Group 1-13,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1670,0,0
+1782038337044,7041,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7041,0,0
+1782038338475,5899,Generate Token Request,200,OK,Thread Group 1-15,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5899,0,0
+1782038338523,5936,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5936,0,0
+1782038339475,5235,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5235,0,0
+1782038343325,1526,Get All Books Request,200,OK,Thread Group 1-11,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1526,0,0
+1782038340547,4540,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4540,0,0
+1782038344063,1591,Verify Book Deleted,200,OK,Thread Group 1-17,text,true,,878,419,20,20,https://demoqa.com/Account/v1/User/952852a5-3a34-4a8f-a489-578e2de04d32,1591,0,0
+1782038340896,4837,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038341291,5192,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038341960,4742,Add First Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4742,0,0
+1782038343498,3314,Generate Token Request,200,OK,Thread Group 1-14,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,3314,0,0
+1782038345544,1424,Get All Books Request,200,OK,Thread Group 1-15,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1424,0,0
+1782038341339,5816,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5816,0,0
+1782038346317,1150,Verify Book Deleted,200,OK,Thread Group 1-18,text,true,,891,419,20,20,https://demoqa.com/Account/v1/User/237beb1a-fc9d-433d-83c6-57672d875c8f,1150,0,0
+1782038342975,4517,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4517,0,0
+1782038343006,4821,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4821,0,166
+1782038343433,4501,Add First Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4501,0,314
+1782038344303,4053,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4053,0,0
+1782038343886,4490,Add Second Book To Collection Request,201,Created,Thread Group 1-4,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4490,0,269
+1782038346585,2050,Login Request,200,OK,Thread Group 1-17,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2050,0,307
+1782038344440,4218,Add Second Book To Collection Request,201,Created,Thread Group 1-2,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4218,0,0
+1782038347260,1398,Get All Books Request,200,OK,Thread Group 1-14,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1398,0,0
+1782038344389,4357,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038345113,3637,Add First Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3637,0,143
+1782038344668,4526,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4526,0,148
+1782038345297,4474,Add First Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4474,0,273
+1782038345239,4672,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4672,0,0
+1782038345541,5091,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5091,0,0
+1782038347962,3423,Login Request,200,OK,Thread Group 1-18,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3423,0,152
+1782038346569,5078,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5078,0,187
+1782038349125,2706,Get User Collection Request,200,OK,Thread Group 1-4,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/0050ad46-7384-4120-a648-d7bbae6c8203,2706,0,0
+1782038349730,2496,Get User Collection Request,200,OK,Thread Group 1-2,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/733df442-be6a-4dc0-99a6-c2beb33c6e40,2496,0,0
+1782038347937,4461,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038348703,4227,Generate Token Request,200,OK,Thread Group 1-17,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4227,0,0
+1782038347955,5030,Add Second Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5030,0,0
+1782038348226,4931,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4931,0,0
+1782038348723,5174,Add Second Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5174,0,143
+1782038348935,4964,Add First Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4964,0,0
+1782038348363,5770,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5770,0,162
+1782038349267,4886,Add First Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4886,0,0
+1782038349931,4680,Add Second Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4680,0,0
+1782038349039,5687,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5687,0,149
+1782038353179,1856,Verify Book Deleted,200,OK,Thread Group 1-19,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/8156d9af-78be-4a82-9455-dca27459182b,1856,0,198
+1782038350401,4831,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4831,0,0
+1782038353956,1298,Get All Books Request,200,OK,Thread Group 1-17,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1298,0,0
+1782038353637,1674,Get User Collection Request,200,OK,Thread Group 1-3,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/bbde9871-af25-498d-8f8b-6f0453c571df,1674,0,0
+1782038350330,5156,Add First Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5156,0,0
+1782038350821,4673,Add Second Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4673,0,0
+1782038350471,5433,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,417
+1782038350835,5075,Add First Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5075,0,152
+1782038354818,1492,Get User Collection Request,200,OK,Thread Group 1-7,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/3c9ed5fc-0a35-49b2-ac9d-37380602c638,1492,0,0
+1782038352163,4262,Add First Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4262,0,0
+1782038352059,4500,Generate Token Request,200,OK,Thread Group 1-18,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4500,0,0
+1782038351025,5579,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5579,0,522
+1782038355139,1497,Get User Collection Request,200,OK,Thread Group 1-12,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/77dd8a2b-261d-4c51-967f-cc1eef57d19b,1497,0,0
+1782038352477,4808,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038355842,1674,Login Request,200,OK,Thread Group 1-19,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,1673,0,0
+1782038356268,1377,Get User Collection Request,200,OK,Thread Group 1-1,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/f1775350-7002-4cdc-b2ee-f1cacca3ac8b,1377,0,0
+1782038354250,3398,Add First Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3398,0,0
+1782038354391,3374,Add Second Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3374,0,0
+1782038353278,5146,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038356119,2372,Add Second Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2372,0,0
+1782038357532,1132,Verify Book Deleted,200,OK,Thread Group 1-20,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/5a501769-2d84-4c00-bbb3-872eed28009c,1132,0,0
+1782038355160,3509,Add Second Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3509,0,0
+1782038355313,3356,Add First Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3356,0,0
+1782038358181,620,Get User Collection Request,200,OK,Thread Group 1-9,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/376d7b47-6446-4041-8cb1-a3287355014f,620,0,0
+1782038354740,4116,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4116,0,415
+1782038358220,780,Get All Books Request,200,OK,Thread Group 1-18,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,780,0,0
+1782038356076,3143,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038356626,2593,Add Second Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2593,0,0
+1782038356746,2473,Add Second Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,2473,0,0
+1782038356509,2762,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,2762,0,0
+1782038356798,2900,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,2900,0,0
+1782038359054,899,Get User Collection Request,200,OK,Thread Group 1-6,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/2d7b4d97-1472-4326-905f-ae248b7dd354,899,0,0
+1782038356982,3328,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038357510,3627,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038358199,3128,Add First Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3128,0,0
+1782038359765,1812,Get User Collection Request,200,OK,Thread Group 1-8,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/dcb24039-e653-4dcc-b689-2e9341e59ad8,1812,0,0
+1782038357531,4641,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038359498,2833,Login Request,200,OK,Thread Group 1-20,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2833,0,0
+1782038360248,2369,Get User Collection Request,200,OK,Thread Group 1-5,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/0899896b-f1a9-4157-ae11-a077bcb444dd,2369,0,0
+1782038358552,4065,Add Second Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4065,0,0
+1782038360343,2315,Get User Collection Request,200,OK,Thread Group 1-10,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/5a6b9dae-0f0f-47c5-9431-f09fd5180243,2315,0,0
+1782038358735,4184,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038358757,4265,Generate Token Request,200,OK,Thread Group 1-19,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4265,0,0
+1782038359059,4245,Add Second Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4245,0,0
+1782038362460,977,Verify Book Deleted,200,OK,Thread Group 1-4,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/0050ad46-7384-4120-a648-d7bbae6c8203,977,0,0
+1782038359189,4287,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038359364,4596,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038359525,4445,Add First Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4445,0,0
+1782038362978,1295,Get User Collection Request,200,OK,Thread Group 1-16,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/fb45ea43-d0c4-402a-940a-d83facc4bf84,1295,0,0
+1782038359849,4716,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038360170,4855,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4855,0,0
+1782038359989,5036,Add First Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5036,0,0
+1782038362486,2584,Generate Token Request,200,OK,Thread Group 1-20,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,2584,0,0
+1782038360594,4836,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4836,0,0
+1782038360719,5354,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038364375,2337,Verify Book Deleted,200,OK,Thread Group 1-2,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/733df442-be6a-4dc0-99a6-c2beb33c6e40,2337,0,0
+1782038364568,2147,Get All Books Request,200,OK,Thread Group 1-19,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2147,0,0
+1782038360856,5966,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038363352,3973,Get User Collection Request,200,OK,Thread Group 1-13,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/6b9c0e35-bc80-4237-909c-0a63d26dbc08,3973,0,0
+1782038362582,4751,Add Second Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4751,0,0
+1782038361582,6183,Delete Book Request,204,No Content,Thread Group 1-8,,false,"The operation lasted too long: It took 6,183 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038363051,5574,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038364827,3801,Login Request,200,OK,Thread Group 1-4,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3801,0,0
+1782038366222,2673,Verify Book Deleted,200,OK,Thread Group 1-3,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/bbde9871-af25-498d-8f8b-6f0453c571df,2673,0,0
+1782038366495,2412,Get All Books Request,200,OK,Thread Group 1-20,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2412,0,0
+1782038366897,2115,Verify Book Deleted,200,OK,Thread Group 1-12,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/77dd8a2b-261d-4c51-967f-cc1eef57d19b,2115,0,0
+1782038363458,5729,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038363640,6157,Delete Book Request,204,No Content,Thread Group 1-5,,false,"The operation lasted too long: It took 6,157 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038368110,1965,Get User Collection Request,200,OK,Thread Group 1-11,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/5d5c9c1f-6c56-4d3a-844a-a7e89cc7410b,1965,0,0
+1782038364041,6395,Delete Book Request,204,No Content,Thread Group 1-10,,false,"The operation lasted too long: It took 6,395 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038365750,4752,Add Second Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4752,0,0
+1782038365063,5588,Add Second Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5588,0,0
+1782038364689,6137,Delete Book Request,204,No Content,Thread Group 1-9,,false,"The operation lasted too long: It took 6,137 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038368023,2955,Login Request,200,OK,Thread Group 1-2,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2955,0,0
+1782038369347,1778,Verify Book Deleted,200,OK,Thread Group 1-7,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/3c9ed5fc-0a35-49b2-ac9d-37380602c638,1778,0,0
+1782038365943,5717,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038366336,6045,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6045,0,0
+1782038369645,3321,Login Request,200,OK,Thread Group 1-3,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3321,0,0
+1782038369430,3763,Login Request,200,OK,Thread Group 1-12,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3763,0,0
+1782038367536,5665,Add First Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5665,0,0
+1782038370192,3181,Verify Book Deleted,200,OK,Thread Group 1-1,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/f1775350-7002-4cdc-b2ee-f1cacca3ac8b,3181,0,0
+1782038367505,6019,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6019,0,0
+1782038369346,4566,Generate Token Request,200,OK,Thread Group 1-4,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4566,0,0
+1782038371406,2667,Get User Collection Request,200,OK,Thread Group 1-15,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8d51c10a-fdff-4900-9375-c0c3bca86342,2667,0,0
+1782038368212,5982,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038371609,2741,Get User Collection Request,200,OK,Thread Group 1-14,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/375da2ea-1199-4af4-9e76-693871216016,2741,0,0
+1782038371995,2816,Verify Book Deleted,200,OK,Thread Group 1-9,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/376d7b47-6446-4041-8cb1-a3287355014f,2816,0,0
+1782038368242,6645,Delete Book Request,204,No Content,Thread Group 1-6,,false,"The operation lasted too long: It took 6,645 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038371478,3847,Login Request,200,OK,Thread Group 1-7,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3847,0,0
+1782038369343,6404,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6404,0,0
+1782038369661,6455,Delete Book Request,204,No Content,Thread Group 1-8,,false,"The operation lasted too long: It took 6,455 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038371824,4686,Generate Token Request,200,OK,Thread Group 1-2,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4686,0,0
+1782038371017,5650,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038374274,3008,Login Request,200,OK,Thread Group 1-1,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3008,0,0
+1782038371022,6336,Delete Book Request,204,No Content,Thread Group 1-5,,false,"The operation lasted too long: It took 6,336 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038371442,6644,Delete Book Request,204,No Content,Thread Group 1-10,,false,"The operation lasted too long: It took 6,644 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038375593,2857,Get All Books Request,200,OK,Thread Group 1-4,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2857,0,0
+1782038373595,5167,Generate Token Request,200,OK,Thread Group 1-3,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5167,0,0
+1782038372470,6342,Delete Book Request,204,No Content,Thread Group 1-16,,false,"The operation lasted too long: It took 6,342 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038375890,3013,Verify Book Deleted,200,OK,Thread Group 1-6,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/2d7b4d97-1472-4326-905f-ae248b7dd354,3013,0,0
+1782038377075,2179,Verify Book Deleted,200,OK,Thread Group 1-8,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/dcb24039-e653-4dcc-b689-2e9341e59ad8,2179,0,0
+1782038375424,3973,Login Request,200,OK,Thread Group 1-9,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,3973,0,0
+1782038372898,6562,Add First Book To Collection Request,201,Created,Thread Group 1-18,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6562,0,0
+1782038377682,1937,Get All Books Request,200,OK,Thread Group 1-2,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1936,0,0
+1782038374548,5242,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5242,0,0
+1782038375081,5182,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038374256,6199,Generate Token Request,200,OK,Thread Group 1-12,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6199,0,0
+1782038373590,6871,Add Second Book To Collection Request,201,Created,Thread Group 1-17,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,6871,0,0
+1782038378596,2092,Verify Book Deleted,200,OK,Thread Group 1-5,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/0899896b-f1a9-4157-ae11-a077bcb444dd,2092,0,0
+1782038375373,5385,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038379164,1869,Get All Books Request,200,OK,Thread Group 1-3,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1869,0,0
+1782038379015,2018,Verify Book Deleted,200,OK,Thread Group 1-16,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/fb45ea43-d0c4-402a-940a-d83facc4bf84,2018,0,0
+1782038375530,5712,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038379699,1705,Verify Book Deleted,200,OK,Thread Group 1-10,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/5a6b9dae-0f0f-47c5-9431-f09fd5180243,1705,0,0
+1782038376704,5080,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-20,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5080,0,0
+1782038379758,2461,Login Request,200,OK,Thread Group 1-6,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2461,0,0
+1782038376407,5865,Generate Token Request,200,OK,Thread Group 1-7,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5865,0,0
+1782038377511,5058,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038380509,2127,Login Request,200,OK,Thread Group 1-8,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2127,0,0
+1782038381793,1383,Get All Books Request,200,OK,Thread Group 1-12,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1383,0,0
+1782038381694,1543,Get User Collection Request,200,OK,Thread Group 1-17,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/738ce51e-a2c0-4082-a756-5e8bcb70c9f9,1543,0,0
+1782038382033,1583,Verify Book Deleted,200,OK,Thread Group 1-13,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/6b9c0e35-bc80-4237-909c-0a63d26dbc08,1583,0,0
+1782038381956,2085,Login Request,200,OK,Thread Group 1-16,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2085,0,0
+1782038380111,3996,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3996,0,0
+1782038378512,5880,Generate Token Request,200,OK,Thread Group 1-1,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,5880,0,0
+1782038380626,4240,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4240,0,0
+1782038382841,2025,Login Request,200,OK,Thread Group 1-5,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2025,0,0
+1782038382341,2947,Login Request,200,OK,Thread Group 1-10,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2947,0,0
+1782038381427,4191,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038383580,2164,Verify Book Deleted,200,OK,Thread Group 1-11,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/5d5c9c1f-6c56-4d3a-844a-a7e89cc7410b,2164,0,0
+1782038381755,4244,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038383689,2557,Login Request,200,OK,Thread Group 1-13,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2557,0,0
+1782038380506,5753,Add First Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5753,0,0
+1782038380058,6262,Generate Token Request,200,OK,Thread Group 1-9,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6262,0,0
+1782038380334,5991,Add Second Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5991,0,0
+1782038383792,2533,Get All Books Request,200,OK,Thread Group 1-7,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2533,0,0
+1782038381823,4798,Add First Book To Collection Request,201,Created,Thread Group 1-20,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4798,0,0
+1782038382252,4567,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4567,0,0
+1782038386005,940,Get All Books Request,200,OK,Thread Group 1-1,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,940,0,0
+1782038383826,3633,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038384971,3128,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3127,0,0
+1782038382348,6232,Generate Token Request,200,OK,Thread Group 1-6,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6232,0,0
+1782038386661,2359,Verify Book Deleted,200,OK,Thread Group 1-15,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/8d51c10a-fdff-4900-9375-c0c3bca86342,2359,0,0
+1782038386747,2589,Verify Book Deleted,200,OK,Thread Group 1-14,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/375da2ea-1199-4af4-9e76-693871216016,2589,0,0
+1782038386565,2848,Login Request,200,OK,Thread Group 1-11,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2848,0,0
+1782038385136,4739,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-4,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4739,0,0
+1782038383447,6755,Generate Token Request,200,OK,Thread Group 1-8,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6755,0,0
+1782038386925,3444,Get All Books Request,200,OK,Thread Group 1-9,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3444,0,0
+1782038386479,4536,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4536,0,0
+1782038387134,3910,Get User Collection Request,200,OK,Thread Group 1-18,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/e0069b95-9099-4cfe-b106-b7a29130d256,3909,0,0
+1782038385049,6697,Generate Token Request,200,OK,Thread Group 1-16,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,6697,0,0
+1782038386537,7033,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-2,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7033,0,0
+1782038385907,8443,Generate Token Request,200,OK,Thread Group 1-5,text,false,"The operation lasted too long: It took 8,443 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8443,0,0
+1782038390126,4294,Login Request,200,OK,Thread Group 1-14,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,4294,0,0
+1782038390298,4144,Get All Books Request,200,OK,Thread Group 1-6,text,false,"The operation lasted too long: It took 4,144 milliseconds, but should not have lasted longer than 4,000 milliseconds.",4762,224,20,20,https://demoqa.com/BookStore/v1/Books,4144,0,0
+1782038389595,5035,Login Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 5,035 milliseconds, but should not have lasted longer than 5,000 milliseconds.",624,322,20,20,https://demoqa.com/Account/v1/Login,5035,0,0
+1782038391373,3288,Get All Books Request,200,OK,Thread Group 1-8,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,3288,0,0
+1782038387794,7820,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-3,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,7820,0,0
+1782038392760,2868,Get All Books Request,200,OK,Thread Group 1-16,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2868,0,0
+1782038387966,7979,Delete Book Request,204,No Content,Thread Group 1-17,,false,"The operation lasted too long: It took 7,979 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038386768,9625,Generate Token Request,200,OK,Thread Group 1-10,text,false,"The operation lasted too long: It took 9,625 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,9625,0,0
+1782038388206,8260,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8260,0,0
+1782038387049,9421,Add Second Book To Collection Request,201,Created,Thread Group 1-19,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,9421,0,0
+1782038388307,8500,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-12,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,8500,0,0
+1782038391043,6191,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,6191,0,0
+1782038391948,5702,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-7,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5702,0,0
+1782038386918,10734,Generate Token Request,200,OK,Thread Group 1-13,text,false,"The operation lasted too long: It took 10,734 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,10734,0,0
+1782038395109,2586,Get All Books Request,200,OK,Thread Group 1-5,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2586,0,442
+1782038387796,9899,Add Second Book To Collection Request,201,Created,Thread Group 1-20,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,9899,0,0
+1782038390193,7919,Add First Book To Collection Request,201,Created,Thread Group 1-4,text,false,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,7919,0,0
+1782038392149,6221,Delete Book Request,204,No Content,Thread Group 1-18,,false,"The operation lasted too long: It took 6,221 milliseconds, but should not have lasted longer than 6,000 milliseconds.",185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038396898,1720,Verify Book Deleted,200,OK,Thread Group 1-17,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/738ce51e-a2c0-4082-a756-5e8bcb70c9f9,1720,0,0
+1782038397262,1575,Get All Books Request,200,OK,Thread Group 1-10,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1575,0,0
+1782038397511,1604,Get User Collection Request,200,OK,Thread Group 1-19,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/50768ac2-76e4-40e4-9e14-33476c5d4a73,1604,0,0
+1782038395459,4115,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4115,0,0
+1782038390776,8955,Generate Token Request,200,OK,Thread Group 1-11,text,false,"The operation lasted too long: It took 8,955 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8955,0,0
+1782038394203,5531,Add First Book To Collection Request,201,Created,Thread Group 1-2,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5531,0,0
+1782038395981,4008,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4008,0,0
+1782038398321,1682,Get User Collection Request,200,OK,Thread Group 1-20,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/ce67ecf0-b61b-45f8-8775-3709de4368d6,1681,0,0
+1782038396393,4398,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4398,0,0
+1782038399396,1660,Get All Books Request,200,OK,Thread Group 1-13,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1660,0,0
+1782038397647,3745,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-9,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3745,0,0
+1782038397098,4304,Add First Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4304,0,0
+1782038396492,5095,Add First Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5095,0,0
+1782038395006,7005,Generate Token Request,200,OK,Thread Group 1-14,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,7005,0,0
+1782038397859,4367,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-1,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4367,0,0
+1782038400415,1815,Get All Books Request,200,OK,Thread Group 1-11,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1815,0,0
+1782038399854,2663,Login Request,200,OK,Thread Group 1-17,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2663,0,0
+1782038398990,3931,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038399108,4899,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4899,0,0
+1782038399159,4898,Add First Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4898,0,0
+1782038402197,2069,Get All Books Request,200,OK,Thread Group 1-14,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,2069,0,484
+1782038399487,4881,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4881,0,0
+1782038399517,5141,Add Second Book To Collection Request,201,Created,Thread Group 1-4,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5141,0,0
+1782038400395,4492,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-8,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4492,0,0
+1782038396297,8665,Generate Token Request,200,OK,Thread Group 1-15,text,false,"The operation lasted too long: It took 8,665 milliseconds, but should not have lasted longer than 8,000 milliseconds.",527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,8665,0,0
+1782038403634,1448,Verify Book Deleted,200,OK,Thread Group 1-18,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/e0069b95-9099-4cfe-b106-b7a29130d256,1448,0,0
+1782038400473,4839,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038400507,5209,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-6,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5209,0,0
+1782038401506,4661,Add Second Book To Collection Request,201,Created,Thread Group 1-12,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4661,0,0
+1782038401205,5061,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038400513,5766,Add Second Book To Collection Request,201,Created,Thread Group 1-2,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5766,0,519
+1782038402587,3963,Add First Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3963,0,0
+1782038405455,1357,Get All Books Request,200,OK,Thread Group 1-15,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1357,0,0
+1782038401841,5037,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-16,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5037,0,0
+1782038401942,5735,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5735,0,0
+1782038403700,3981,Add First Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3981,0,0
+1782038406053,2081,Get User Collection Request,200,OK,Thread Group 1-4,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/88f9fbfb-8260-4162-945a-3295b3edfc26,2081,0,397
+1782038402902,5718,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5718,0,0
+1782038403618,5006,Add Second Book To Collection Request,201,Created,Thread Group 1-3,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,5006,0,621
+1782038406851,2038,Get User Collection Request,200,OK,Thread Group 1-12,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/e206b959-61b9-4eab-95bc-22dd22e0d95f,2038,0,0
+1782038404349,4659,Generate Token Request,200,OK,Thread Group 1-17,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,4659,0,0
+1782038406361,2844,Login Request,200,OK,Thread Group 1-18,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2843,0,0
+1782038404994,4322,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4322,0,0
+1782038407954,1748,Get User Collection Request,200,OK,Thread Group 1-2,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/e5d7aa69-6f49-45de-b821-7e0033a9a6d4,1748,0,0
+1782038405975,3888,Add First Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3888,0,191
+1782038405245,4639,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-5,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4639,0,0
+1782038405321,4569,Add Second Book To Collection Request,201,Created,Thread Group 1-7,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4569,0,340
+1782038408925,1200,Get User Collection Request,200,OK,Thread Group 1-3,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/ac06e568-0053-426a-aa5f-d1daf106be16,1200,0,0
+1782038406232,4187,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038406614,3808,Add First Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3808,0,0
+1782038406320,4610,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-10,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4610,0,0
+1782038407508,3928,Add Second Book To Collection Request,201,Created,Thread Group 1-9,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3928,0,155
+1782038410232,1212,Get All Books Request,200,OK,Thread Group 1-17,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,1212,0,153
+1782038406872,4581,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4581,0,0
+1782038408178,3281,Add First Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3281,0,0
+1782038407541,4399,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038408859,3729,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-11,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3729,0,0
+1782038408583,4010,Add Second Book To Collection Request,201,Created,Thread Group 1-1,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4010,0,405
+1782038409601,3313,Generate Token Request,200,OK,Thread Group 1-18,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,3313,0,151
+1782038409169,4249,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038411593,1826,Verify Book Deleted,200,OK,Thread Group 1-19,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/50768ac2-76e4-40e4-9e14-33476c5d4a73,1826,0,0
+1782038412003,1529,Get User Collection Request,200,OK,Thread Group 1-9,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/ec8da7f9-f3e3-45b0-b57e-11fefa03fe0d,1529,0,0
+1782038412080,1615,Get User Collection Request,200,OK,Thread Group 1-7,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/8da8aa3c-dcf5-43db-92ed-3813ba97f8e0,1615,0,0
+1782038409290,4680,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-13,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4680,0,268
+1782038412818,1160,Get User Collection Request,200,OK,Thread Group 1-1,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/6bafee53-ff6e-47d9-925a-02a5966c3c8b,1160,0,0
+1782038413045,940,Get All Books Request,200,OK,Thread Group 1-18,text,true,,4762,224,20,20,https://demoqa.com/BookStore/v1/Books,940,0,0
+1782038413089,1078,Verify Book Deleted,200,OK,Thread Group 1-20,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/ce67ecf0-b61b-45f8-8775-3709de4368d6,1078,0,334
+1782038410469,3717,Add First Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3717,0,0
+1782038410456,4162,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038410777,4229,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-14,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4229,0,0
+1782038411199,3811,Add Second Book To Collection Request,201,Created,Thread Group 1-8,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3811,0,0
+1782038411146,3870,Add Second Book To Collection Request,201,Created,Thread Group 1-6,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3870,0,204
+1782038410921,5084,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,186
+1782038411684,4325,Add First Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4325,0,313
+1782038413924,2223,Login Request,200,OK,Thread Group 1-19,text,true,,624,322,20,20,https://demoqa.com/Account/v1/Login,2223,0,139
+1782038411187,5216,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038412376,4615,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-15,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,4615,0,0
+1782038415058,2046,Get User Collection Request,200,OK,Thread Group 1-6,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/767347f7-e871-4a23-9718-7bcf16beec02,2046,0,0
+1782038414856,2292,Login Request,200,OK,Thread Group 1-20,text,true,,626,323,20,20,https://demoqa.com/Account/v1/Login,2292,0,0
+1782038413456,3982,Add Second Book To Collection Request,201,Created,Thread Group 1-16,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3982,0,138
+1782038415636,1936,Get User Collection Request,200,OK,Thread Group 1-8,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/3a06a999-9ad2-427c-8921-a88229531bbd,1936,0,0
+1782038412405,5305,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,5305,0,0
+1782038413837,3875,Add First Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3875,0,139
+1782038413993,3801,Add First Book To Collection Request,201,Created,Thread Group 1-13,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,3801,0,0
+1782038413577,4406,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038414659,3563,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,20,20,https://demoqa.com/BookStore/v1/Book,3563,0,0
+1782038415005,3745,Delete Book Request,204,No Content,Thread Group 1-4,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038414697,4060,Add Second Book To Collection Request,201,Created,Thread Group 1-5,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4060,0,0
+1782038415305,4148,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038415311,4869,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038415400,5392,Delete Book Request,204,No Content,Thread Group 1-3,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038417460,3977,Generate Token Request,200,OK,Thread Group 1-19,text,true,,527,330,20,20,https://demoqa.com/Account/v1/GenerateToken,3977,0,0
+1782038416535,4908,Add First Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,20,20,https://demoqa.com/BookStore/v1/Books,4907,0,0
+1782038416127,5366,Delete Book Request,204,No Content,Thread Group 1-12,,true,,185,516,20,20,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038419287,2384,Get User Collection Request,200,OK,Thread Group 1-16,text,true,,1465,419,20,20,https://demoqa.com/Account/v1/User/b35cd713-0e35-4ec6-89cd-db67eb056df1,2384,0,0
+1782038419614,2386,Verify Book Deleted,200,OK,Thread Group 1-4,text,true,,329,419,20,20,https://demoqa.com/Account/v1/User/88f9fbfb-8260-4162-945a-3295b3edfc26,2385,0,0
+1782038417521,4775,Delete Book Request,204,No Content,Thread Group 1-2,,true,,185,516,19,19,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038419946,2358,Get User Collection Request,200,OK,Thread Group 1-5,text,true,,1465,419,19,19,https://demoqa.com/Account/v1/User/4dec1d74-a252-4fe8-898c-39177842af49,2358,0,0
+1782038417797,5118,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-17,text,true,,333,516,19,19,https://demoqa.com/BookStore/v1/Book,5118,0,0
+1782038417564,5356,Add Second Book To Collection Request,201,Created,Thread Group 1-10,text,true,,285,502,19,19,https://demoqa.com/BookStore/v1/Books,5356,0,0
+1782038417968,5540,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,19,19,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038421790,1975,Verify Book Deleted,200,OK,Thread Group 1-12,text,true,,329,419,19,19,https://demoqa.com/Account/v1/User/e206b959-61b9-4eab-95bc-22dd22e0d95f,1975,0,0
+1782038421806,2235,Verify Book Deleted,200,OK,Thread Group 1-3,text,true,,329,419,18,18,https://demoqa.com/Account/v1/User/ac06e568-0053-426a-aa5f-d1daf106be16,2235,0,0
+1782038418174,5913,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,17,17,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038418499,5855,Add Second Book To Collection Request,201,Created,Thread Group 1-11,text,true,,285,502,17,17,https://demoqa.com/BookStore/v1/Books,5855,0,0
+1782038422678,2045,Verify Book Deleted,200,OK,Thread Group 1-2,text,true,,329,419,17,17,https://demoqa.com/Account/v1/User/e5d7aa69-6f49-45de-b821-7e0033a9a6d4,2045,0,0
+1782038419078,5690,Delete Book Request,204,No Content,Thread Group 1-9,,true,,185,516,16,16,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038423120,1664,Get All Books Request,200,OK,Thread Group 1-19,text,true,,4762,224,16,16,https://demoqa.com/BookStore/v1/Books,1664,0,0
+1782038418378,6458,Add First Book To Collection Request,201,Created,Thread Group 1-15,text,false,,285,502,16,16,https://demoqa.com/BookStore/v1/Books,6458,0,144
+1782038418630,6207,Add Second Book To Collection Request,201,Created,Thread Group 1-13,text,false,,285,502,16,16,https://demoqa.com/BookStore/v1/Books,6207,0,0
+1782038418490,6427,Generate Token Request,200,OK,Thread Group 1-20,text,true,,528,331,16,16,https://demoqa.com/Account/v1/GenerateToken,6427,0,0
+1782038423836,1466,Get User Collection Request,200,OK,Thread Group 1-10,text,true,,1465,419,16,16,https://demoqa.com/Account/v1/User/fcf0c85a-222d-4de6-815b-91cbd518f458,1466,0,0
+1782038419525,5874,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-18,text,true,,333,516,16,16,https://demoqa.com/BookStore/v1/Book,5874,0,0
+1782038425053,731,Get User Collection Request,200,OK,Thread Group 1-13,text,true,,1465,419,16,16,https://demoqa.com/Account/v1/User/6effae3c-f0ec-4c2f-a538-7c2a6d5b5f81,731,0,0
+1782038421944,3848,Add Second Book To Collection Request,201,Created,Thread Group 1-14,text,true,,285,502,16,16,https://demoqa.com/BookStore/v1/Books,3848,0,0
+1782038420580,5281,Delete Book Request,204,No Content,Thread Group 1-1,,true,,185,516,16,16,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038425237,735,Get User Collection Request,200,OK,Thread Group 1-11,text,true,,1465,419,16,16,https://demoqa.com/Account/v1/User/a4e03061-9788-4df0-a8f4-87dc148c7537,735,0,0
+1782038420752,5414,Delete Book Request,204,No Content,Thread Group 1-7,,true,,185,516,16,16,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038425668,651,Verify Book Deleted,200,OK,Thread Group 1-9,text,true,,329,419,16,16,https://demoqa.com/Account/v1/User/ec8da7f9-f3e3-45b0-b57e-11fefa03fe0d,651,0,0
+1782038423682,2644,Add First Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,15,15,https://demoqa.com/BookStore/v1/Books,2644,0,0
+1782038426317,195,Get All Books Request,200,OK,Thread Group 1-20,text,true,,4762,224,15,15,https://demoqa.com/BookStore/v1/Books,195,0,0
+1782038422153,4427,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,15,15,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038423279,3804,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,15,15,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038424773,2704,Delete Book Request,204,No Content,Thread Group 1-8,,true,,185,516,15,15,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038426739,791,Verify Book Deleted,200,OK,Thread Group 1-1,text,true,,329,419,15,15,https://demoqa.com/Account/v1/User/6bafee53-ff6e-47d9-925a-02a5966c3c8b,791,0,0
+1782038424945,3021,Delete Book Request,204,No Content,Thread Group 1-6,,true,,185,516,14,14,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038427068,1043,Verify Book Deleted,200,OK,Thread Group 1-7,text,true,,329,419,14,14,https://demoqa.com/Account/v1/User/8da8aa3c-dcf5-43db-92ed-3813ba97f8e0,1043,0,0
+1782038425746,2701,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,13,13,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038426635,1926,Add Second Book To Collection Request,201,Created,Thread Group 1-15,text,true,,285,502,13,13,https://demoqa.com/BookStore/v1/Books,1926,0,0
+1782038427828,915,Get User Collection Request,200,OK,Thread Group 1-14,text,true,,1465,419,13,13,https://demoqa.com/Account/v1/User/571f3ee2-9e50-4557-8f8c-d67ed5d52cd6,915,0,0
+1782038428040,861,Verify Book Deleted,200,OK,Thread Group 1-8,text,true,,329,419,13,13,https://demoqa.com/Account/v1/User/3a06a999-9ad2-427c-8921-a88229531bbd,861,0,0
+1782038426428,2475,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,12,12,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038426628,2502,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,12,12,https://demoqa.com/BookStore/v1/Book,2502,0,0
+1782038427060,2071,Add Second Book To Collection Request,201,Created,Thread Group 1-17,text,true,,285,502,12,12,https://demoqa.com/BookStore/v1/Books,2071,0,0
+1782038427076,2063,Add First Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,12,12,https://demoqa.com/BookStore/v1/Books,2063,0,0
+1782038426684,2678,Delete Book Request,204,No Content,Thread Group 1-16,,true,,185,516,12,12,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038429299,283,Get User Collection Request,200,OK,Thread Group 1-15,text,true,,1465,419,12,12,https://demoqa.com/Account/v1/User/7b89f9c2-e4e7-4094-aee3-58bab8140963,283,0,0
+1782038429396,307,Verify Book Deleted,200,OK,Thread Group 1-6,text,true,,329,419,12,12,https://demoqa.com/Account/v1/User/767347f7-e871-4a23-9718-7bcf16beec02,307,0,0
+1782038429402,428,Verify Book Deleted,200,OK,Thread Group 1-16,text,true,,329,419,11,11,https://demoqa.com/Account/v1/User/b35cd713-0e35-4ec6-89cd-db67eb056df1,428,0,0
+1782038426865,3077,Pre-Clean Delete Book1 Request,400,Bad Request,Thread Group 1-20,text,true,,333,517,10,10,https://demoqa.com/BookStore/v1/Book,3076,0,0
+1782038429939,308,Get User Collection Request,200,OK,Thread Group 1-17,text,true,,1465,419,10,10,https://demoqa.com/Account/v1/User/a8c2bf53-51ec-46b1-8f41-144c3f3a8ad4,308,0,0
+1782038427188,3171,Delete Book Request,204,No Content,Thread Group 1-5,,true,,185,516,10,10,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038427248,3316,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,10,10,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038429522,1442,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-19,text,true,,333,516,10,10,https://demoqa.com/BookStore/v1/Book,1442,0,0
+1782038429729,1752,Delete Book Request,204,No Content,Thread Group 1-10,,true,,185,516,10,10,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038431012,480,Add Second Book To Collection Request,201,Created,Thread Group 1-18,text,true,,285,502,10,10,https://demoqa.com/BookStore/v1/Books,480,0,0
+1782038429978,1865,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,10,10,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038430533,1587,Delete Book Request,204,No Content,Thread Group 1-13,,true,,185,516,10,10,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038432161,239,Verify Book Deleted,200,OK,Thread Group 1-5,text,true,,329,419,10,10,https://demoqa.com/Account/v1/User/4dec1d74-a252-4fe8-898c-39177842af49,239,0,0
+1782038430763,1660,Pre-Clean Delete Book2 Request,400,Bad Request,Thread Group 1-20,text,true,,333,517,9,9,https://demoqa.com/BookStore/v1/Book,1660,0,0
+1782038432476,267,Verify Book Deleted,200,OK,Thread Group 1-10,text,true,,329,419,9,9,https://demoqa.com/Account/v1/User/fcf0c85a-222d-4de6-815b-91cbd518f458,267,0,0
+1782038431194,1579,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,8,8,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038432632,263,Add First Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,8,8,https://demoqa.com/BookStore/v1/Books,263,0,0
+1782038431439,1630,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,8,8,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038432955,235,Get User Collection Request,200,OK,Thread Group 1-18,text,true,,1465,419,8,8,https://demoqa.com/Account/v1/User/cc2269d4-7756-4685-af4a-aa80ed70aec4,235,0,0
+1782038431646,1822,Delete Book Request,204,No Content,Thread Group 1-11,,true,,185,516,8,8,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038433315,408,Verify Book Deleted,200,OK,Thread Group 1-13,text,true,,329,419,8,8,https://demoqa.com/Account/v1/User/6effae3c-f0ec-4c2f-a538-7c2a6d5b5f81,408,0,0
+1782038433198,904,Delete Book Request,204,No Content,Thread Group 1-17,,true,,185,516,7,7,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038433778,334,Add First Book To Collection Request,201,Created,Thread Group 1-20,text,true,,285,503,7,7,https://demoqa.com/BookStore/v1/Books,334,0,0
+1782038433931,379,Add Second Book To Collection Request,201,Created,Thread Group 1-19,text,true,,285,502,7,7,https://demoqa.com/BookStore/v1/Books,379,0,0
+1782038433281,1202,Delete Book Request,204,No Content,Thread Group 1-14,,true,,185,516,7,7,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038434513,320,Get User Collection Request,200,OK,Thread Group 1-19,text,true,,1465,419,7,7,https://demoqa.com/Account/v1/User/4521f326-07d2-4b96-a25f-f94ebe917372,320,0,0
+1782038434588,336,Verify Book Deleted,200,OK,Thread Group 1-17,text,true,,329,419,7,7,https://demoqa.com/Account/v1/User/a8c2bf53-51ec-46b1-8f41-144c3f3a8ad4,336,0,0
+1782038433468,1491,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,6,6,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038434786,408,Verify Book Deleted,200,OK,Thread Group 1-11,text,true,,329,419,6,6,https://demoqa.com/Account/v1/User/a4e03061-9788-4df0-a8f4-87dc148c7537,408,0,0
+1782038435044,381,Add Second Book To Collection Request,201,Created,Thread Group 1-20,text,true,,285,503,5,5,https://demoqa.com/BookStore/v1/Books,381,0,0
+1782038433947,1509,Delete Book Request,204,No Content,Thread Group 1-15,,true,,185,516,5,5,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038435373,267,Verify Book Deleted,200,OK,Thread Group 1-14,text,true,,329,419,5,5,https://demoqa.com/Account/v1/User/571f3ee2-9e50-4557-8f8c-d67ed5d52cd6,267,0,0
+1782038435526,397,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,4,4,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038436173,396,Delete Book Request,204,No Content,Thread Group 1-18,,true,,185,516,4,4,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038437163,231,Verify Book Deleted,200,OK,Thread Group 1-15,text,true,,329,419,4,4,https://demoqa.com/Account/v1/User/7b89f9c2-e4e7-4094-aee3-58bab8140963,231,0,0
+1782038437213,264,Get User Collection Request,200,OK,Thread Group 1-20,text,true,,1465,420,3,3,https://demoqa.com/Account/v1/User/8aa5e731-b702-406e-ab2d-76cf4ebd42dc,264,0,0
+1782038437218,493,Delete Book Request,204,No Content,Thread Group 1-19,,true,,185,516,3,3,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038437629,163,Verify Book Deleted,200,OK,Thread Group 1-18,text,true,,329,419,3,3,https://demoqa.com/Account/v1/User/cc2269d4-7756-4685-af4a-aa80ed70aec4,163,0,0
+1782038437929,380,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,517,2,2,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038438413,153,Verify Book Deleted,200,OK,Thread Group 1-19,text,true,,329,419,2,2,https://demoqa.com/Account/v1/User/4521f326-07d2-4b96-a25f-f94ebe917372,153,0,0
+1782038439526,463,Delete Book Request,204,No Content,Thread Group 1-20,,true,,185,517,1,1,https://demoqa.com/BookStore/v1/Book,0,0,0
+1782038441720,181,Verify Book Deleted,200,OK,Thread Group 1-20,text,true,,329,420,1,1,https://demoqa.com/Account/v1/User/8aa5e731-b702-406e-ab2d-76cf4ebd42dc,181,0,0
